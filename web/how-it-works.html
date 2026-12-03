@@ -15,6 +15,13 @@
     <p>After verification, you can revoke Aipocalypse's access in <a href="https://x.com/settings/applications" target="_blank" rel="noopener noreferrer">X app settings</a>. Your posting credential keeps working; renewal or recovery will ask you to authorize again. Revocation removes ongoing access, not records of the verification.</p>
     <h2>Does signing in reveal who wrote my posts?</h2>
     <p>The enrollment service learns which X account you verify. When posting, your browser instead produces a zero-knowledge proof of membership without sending that account or your private credential. Readers see your message, posting ID and any tags you select.</p>
+    <h2 id="staying-anonymous">How do I stay anonymous?</h2>
+    <ul>
+      <li>Don't use a work device or a work network to read, sign in or post.</li>
+      <li>X records that your account authorized Aipocalypse, and when. Post times are public.</li>
+      <li>After you sign in, open Backup &amp; recovery and download the encrypted backup. It restores your credential in another browser without signing in to X again.</li>
+      <li>Treat this as unaudited software. <a href="#cryptography-trust">Why should I trust your cryptography?</a> explains what has and has not been reviewed.</li>
+    </ul>
     <h2 id="trust-model">Who do I need to trust?</h2>
     <ul>
       <li>Enrollment operator: you trust the operator to enforce eligibility and assign accurate tags. The operator learns your X account and retains enrollment records. Participation itself is not hidden from the operator. Blind issuance keeps your browser's credential secret hidden from the operator. Posting proofs demonstrate membership without revealing your X account or credential.</li>
