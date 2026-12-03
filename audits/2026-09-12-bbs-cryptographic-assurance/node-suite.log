@@ -1,0 +1,145 @@
+
+> test:bbs
+> node --test prototype/bbs/test/*.test.mjs
+
+TAP version 13
+# (node:774434) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: invalid proofs never enter a write transaction; a competing acceptance is rechecked
+ok 1 - invalid proofs never enter a write transaction; a competing acceptance is rechecked
+  ---
+  duration_ms: 346.368451
+  type: 'test'
+  ...
+# Subtest: archive uses bounded keyset pages and refuses oversized stored rows
+ok 2 - archive uses bounded keyset pages and refuses oversized stored rows
+  ---
+  duration_ms: 176.028525
+  type: 'test'
+  ...
+# Subtest: browser JSON reader bounds announced and chunked bodies and cancels oversized streams
+ok 3 - browser JSON reader bounds announced and chunked bodies and cancels oversized streams
+  ---
+  duration_ms: 7.052269
+  type: 'test'
+  ...
+# (node:774435) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: dev server rejects unprotected in-workspace database paths before opening them
+ok 4 - dev server rejects unprotected in-workspace database paths before opening them
+  ---
+  duration_ms: 1.070824
+  type: 'test'
+  ...
+# Subtest: BBS+ presentation binds post, tags, issuer, nonce, epoch and posting ID
+ok 5 - BBS+ presentation binds post, tags, issuer, nonce, epoch and posting ID
+  ---
+  duration_ms: 1059.330761
+  type: 'test'
+  ...
+# Subtest: blind request verifies possession; only browser can finish and validate issuance
+ok 6 - blind request verifies possession; only browser can finish and validate issuance
+  ---
+  duration_ms: 148.181985
+  type: 'test'
+  ...
+# Subtest: encrypted recovery preserves thread, rolled and saved IDs; renewal reuses holder secret
+ok 7 - encrypted recovery preserves thread, rolled and saved IDs; renewal reuses holder secret
+  ---
+  duration_ms: 483.652038
+  type: 'test'
+  ...
+# Subtest: SQLite restart retains exact issuance, private vault and idempotent post acceptance
+ok 8 - SQLite restart retains exact issuance, private vault and idempotent post acceptance
+  ---
+  duration_ms: 320.532486
+  type: 'test'
+  ...
+# (node:774435) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# (node:774435) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: independent SQLite connections cannot issue two different credentials for one account/epoch
+ok 9 - independent SQLite connections cannot issue two different credentials for one account/epoch
+  ---
+  duration_ms: 371.786636
+  type: 'test'
+  ...
+# Subtest: acknowledged issuance survives abrupt issuer process termination
+ok 10 - acknowledged issuance survives abrupt issuer process termination
+  ---
+  duration_ms: 640.047669
+  type: 'test'
+  ...
+# (node:774437) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# vite v7.3.6 building client environment for production...
+# Subtest: explicit release pin survives restarts, refuses overwrite and rejects another database
+ok 11 - explicit release pin survives restarts, refuses overwrite and rejects another database
+  ---
+  duration_ms: 208.591062
+  type: 'test'
+  ...
+# transforming...
+# ✓ 10 modules transformed.
+# rendering chunks...
+# computing gzip size...
+# ../../tmp/bbs-build-HEXVz7/build/assets/worker-C5xIQBSl.js      0.45 kB
+# ../../tmp/bbs-build-HEXVz7/build/prototype/bbs/index.html       2.63 kB │ gzip: 1.22 kB
+# ../../tmp/bbs-build-HEXVz7/build/assets/index-BYo-N0RE.js      27.55 kB
+# ../../tmp/bbs-build-HEXVz7/build/assets/bbs-CD9TiNzl.js     8,154.68 kB
+# ../../tmp/bbs-build-HEXVz7/build/assets/index-DlQjupdv.js      12.97 kB │ gzip: 5.04 kB
+# ✓ built in 3.03s
+# Subtest: real Vite build embeds the explicit public key without an API or private database copy
+ok 12 - real Vite build embeds the explicit public key without an API or private database copy
+  ---
+  duration_ms: 3150.369936
+  type: 'test'
+  ...
+# Subtest: issuance request is scoped to the forum, issuer key and epoch
+ok 13 - issuance request is scoped to the forum, issuer key and epoch
+  ---
+  duration_ms: 178.515371
+  type: 'test'
+  ...
+# Subtest: same-forum key rotation preserves saved, thread and rolled IDs after reissuance
+ok 14 - same-forum key rotation preserves saved, thread and rolled IDs after reissuance
+  ---
+  duration_ms: 928.574751
+  type: 'test'
+  ...
+# Subtest: different forums isolate IDs and credentials even with the same issuer and holder secrets
+ok 15 - different forums isolate IDs and credentials even with the same issuer and holder secrets
+  ---
+  duration_ms: 1021.235499
+  type: 'test'
+  ...
+# (node:774448) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: fixed snapshot matches all 31 existing corpus labels and stable IDs
+ok 16 - fixed snapshot matches all 31 existing corpus labels and stable IDs
+  ---
+  duration_ms: 1.630657
+  type: 'test'
+  ...
+# Subtest: issuer, holder completion and verifier reject non-catalog tag values
+ok 17 - issuer, holder completion and verifier reject non-catalog tag values
+  ---
+  duration_ms: 368.150134
+  type: 'test'
+  ...
+# Subtest: raw-tag databases and changed protocol metadata fail closed
+ok 18 - raw-tag databases and changed protocol metadata fail closed
+  ---
+  duration_ms: 34.167674
+  type: 'test'
+  ...
+1..18
+# tests 18
+# suites 0
+# pass 18
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 3694.32944

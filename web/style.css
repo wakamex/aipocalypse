@@ -1,0 +1,69 @@
+:root { font-family: ui-sans-serif, system-ui, sans-serif; color: #333b38; background: #f3f1e9; font-synthesis: none; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { width: 100%; padding: 24px; margin: 0; }
+header { border-bottom: 1px solid #c9cfc3; margin-bottom: 12px; }
+.eyebrow { font: 12px ui-monospace, monospace; color: #627566; }
+h1 { font: 28px ui-monospace, monospace; margin: 12px 0 6px; color: #2f5340; }
+h2 { font-size: 19px; font-weight: 500; margin-top: 30px; }
+p { line-height: 1.5; }
+aside { padding: 7px 10px; background: #e8e1c9; border-left: 3px solid #9e8851; font-size: 12px; margin-bottom: 12px; }
+form, #demo { border: 1px solid #c9cfc3; padding: 14px; background: #faf9f4; margin-bottom: 12px; }
+details { padding: 8px 0; margin: 0; }
+summary { cursor: pointer; color: #385d46; font-size: 13px; }
+textarea { width: 100%; resize: vertical; border: 1px solid #b8c2b4; margin: 10px 0; padding: 10px; font: inherit; background: #fffefb; }
+fieldset { border: 0; padding: 4px 0; margin: 0; }
+legend, .fine, #identity-status, footer { font-size: 13px; color: #68736c; }
+fieldset label { display: inline-flex; align-items: center; gap: 4px; margin: 0 12px 0 0; min-height: 36px; font-size: 14px; }
+button { font: inherit; border: 1px solid #385d46; background: #385d46; color: white; padding: 9px 16px; cursor: pointer; border-radius: 3px; }
+button.secondary { background: transparent; color: #385d46; margin: 0; padding: 7px 10px; font-size: 13px; }
+button:disabled { opacity: .55; cursor: wait; }
+.actions, .trip, .posting-identity { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin-top: 8px; }
+#posting-id, #posting-id-name { max-width: 100%; padding: 8px; font: inherit; }
+#posting-id-preview { font: 13px ui-monospace, monospace; overflow-wrap: anywhere; min-width: 0; }
+input[type=password], input[type=file] { display: block; padding: 10px; margin: 8px 0; max-width: 100%; }
+#status { color: #385d46; font-size: 13px; margin: 8px 0; }
+#status.error { color: #9a332c; }
+article { border-top: 1px solid #c9cfc3; padding: 10px 0; }
+article.linked-post { background: #e8eddf; }
+article .meta { display: flex; flex-wrap: wrap; align-items: center; gap: 5px 10px; font: 12px ui-monospace, monospace; color: #627566; }
+article time { cursor: pointer; }
+.id-color-0 { color: #285b39; }
+.id-color-1 { color: #245d78; }
+.id-color-2 { color: #414d8a; }
+.id-color-3 { color: #724375; }
+.id-color-4 { color: #8a3b4c; }
+.id-color-5 { color: #805024; }
+.id-color-6 { color: #596024; }
+.id-color-7 { color: #23625d; }
+article .tag { background: #e8eddf; padding: 2px 5px; border-radius: 3px; }
+#pagination { display: flex; gap: 16px; flex-wrap: wrap; align-items: center; margin-top: 20px; }
+#new-thread { margin-left: 16px; font-size: 13px; }
+#boards { display: flex; gap: 16px; flex-wrap: wrap; margin-top: 12px; }
+#boards a[aria-current=page] { text-decoration: underline; text-underline-offset: 5px; }
+label[for=post-board] { display: block; margin-top: 12px; }
+#post-board { margin: 6px 0 12px; padding: 6px; font: inherit; }
+#composer { margin-top: 24px; }
+article p { white-space: pre-wrap; overflow-wrap: anywhere; margin: 8px 0; }
+footer { border-top: 1px solid #c9cfc3; padding-top: 12px; margin-top: 16px; }
+.section-heading { display: flex; align-items: baseline; gap: 12px; margin: 16px 0 8px; }
+.section-heading h2 { margin: 0; font-size: 17px; }
+.section-heading a, #new-thread { font-size: 12px; }
+#board-tagline { margin: 6px 0 12px; font-size: 14px; }
+#disclosure-help, #posting-id-scope, #posting-id-help, #signup-help { margin: 4px 0 8px; font-size: 12px; }
+#id-options { padding: 4px 0; }
+#posting-id-name { min-width: 0; width: 220px; }
+#suggestion-account { min-width: 0; width: 300px; max-width: 100%; padding: 8px; font: inherit; }
+#suggestion-form { margin-top: 8px; }
+#suggestion-form p { margin: 8px 0 0; }
+a { color: #385d46; }
+[hidden] { display: none !important; }
+@media (max-width: 550px) { main { padding: 16px 14px; } h1 { font-size: 25px; } form { padding: 12px; } }
+#pending-text { white-space: pre-wrap; overflow-wrap: anywhere; }
+#recovery h3 { font-size: 14px; font-weight: 500; margin: 14px 0 4px; }
+#recovery #saved-secret { margin: 0; font: 13px ui-monospace, monospace; width: 66ch; max-width: 100%; }
+#restore { padding-left: 12px; }
+#recovery #saved-secret { padding: 10px; border: 1px solid #b8c2b4; }
+.callout { border: 1px solid #9e8851; background: #f4eed8; padding: 12px 14px; margin-bottom: 12px; }
+.callout h2 { margin-top: 0; font-size: 16px; }
+button.link { background: none; border: 0; padding: 0; color: #385d46; text-decoration: underline; font-size: inherit; }

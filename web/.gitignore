@@ -1,0 +1,10 @@
+node_modules/
+dist/
+dist-public/
+dist-*/
+verifier-data/
+private/
+.env
+test-output/
+public-data/
+public-data-x-test/

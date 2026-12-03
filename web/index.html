@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow"><!-- strict-origin keeps paths out of Referer; no-referrer would send Origin: null on the verification form. --><meta name="referrer" content="strict-origin"><title>aipocalypse - speak up before it's too late</title>
+</head>
+<body>
+  <main>
+    <header><span class="eyebrow">aipocalypse - speak up before it's too late</span><nav id="boards" aria-label="Boards"></nav><h1 id="board-title">All boards</h1><p id="board-tagline">People near the frontier. Room to speak anonymously.</p></header>
+    <aside id="mode">Loading…</aside>
+    <details id="suggestions" hidden><summary>Suggest an X account for eligibility</summary>
+      <form id="suggestion-form">
+        <label for="suggestion-account">X handle or profile link</label>
+        <div class="trip"><input id="suggestion-account" name="account" type="text" maxlength="200" placeholder="@handle or https://x.com/handle" required autocomplete="off" aria-describedby="suggestion-privacy"><button id="suggestion-submit" type="submit" class="secondary">Suggest</button></div>
+        <p id="suggestion-privacy" class="fine">No login needed. This form saves your IP address with the suggested account for private review and deduplication. Repeat suggestions from the same IP count once per account. Suggestions are not anonymous posts.</p>
+        <p id="suggestion-status" class="fine" role="status" aria-live="polite"></p>
+      </form>
+    </details>
+    <section aria-label="Posts"><div class="section-heading"><h2 id="posts-title">Threads</h2><a id="all-threads" href="/" hidden>All threads</a></div><div id="posts"><p>Loading posts…</p></div><nav id="pagination" aria-label="History pages" hidden></nav></section>
+    <section id="passive" class="callout" hidden aria-label="Inactive tab"><p>Another tab is active for posting, verification and backups. You can read here, or switch to this tab to write and post.</p><button id="use-tab" type="button">Use this tab</button></section>
+    <form id="composer" aria-busy="true">
+      <label id="composer-label" for="text">Start a thread</label><a id="new-thread" href="/" hidden>Start a new thread</a>
+      <div id="board-picker"><label for="post-board">Board</label><select id="post-board" aria-label="Destination board"></select></div>
+      <textarea id="text" maxlength="4000" rows="4" placeholder="Write a post…"></textarea>
+      <fieldset id="disclosures" disabled hidden><legend>Optional tags</legend>
+      </fieldset>
+      <p id="disclosure-help" class="fine" hidden></p>
+      <details id="id-options"><summary>Saved IDs</summary>
+        <div class="trip"><label for="posting-id">Use</label><select id="posting-id" aria-describedby="posting-id-help"></select></div>
+        <details id="create-id"><summary>New saved ID</summary><div class="trip"><input id="posting-id-name" type="text" maxlength="60" placeholder="Private nickname (optional)" aria-label="Private nickname for new posting ID"><button id="new-trip" type="button" class="secondary">Create ID</button></div></details>
+        <p id="posting-id-help" class="fine">Saved IDs work across threads and boards. Nicknames stay private.</p>
+      </details>
+      <div class="posting-identity"><output id="posting-id-preview" aria-live="polite">Verify to see your posting ID.</output><button id="roll-id" type="button" class="secondary">Roll new ID</button></div>
+      <p id="posting-id-scope" class="fine"></p>
+      <div class="actions"><button id="submit" type="submit" autocomplete="off" disabled>Loading…</button><span id="identity-status" class="fine">First post requires verification.</span><span id="x-revoke" class="fine" hidden>· <a href="https://x.com/settings/applications" target="_blank" rel="noopener noreferrer" title="Select Aipocalypse, then revoke access. Posting keeps working.">Revoke X access</a></span></div>
+      <p id="signup-help" class="fine">X verifies your account once per 90-day period; posts use your anonymous credential. <a href="/how-it-works.html#trust-model">Privacy details</a><br>Already verified in another browser? <button id="open-restore" type="button" class="link">Restore your credential</button></p>
+    </form>
+    <section id="save-secret" class="callout" hidden aria-labelledby="save-secret-title">
+      <h2 id="save-secret-title">Save your recovery secret</h2>
+      <p>Each X account gets one credential per 90-day period. If this browser's data is cleared or you switch browsers without your recovery secret or a backup file, you cannot post with this account until <span id="save-secret-until"></span>.</p>
+      <div class="actions"><button id="callout-copy" type="button">Copy recovery secret</button><button id="open-backup" type="button" class="secondary">Backup options</button><button id="secret-saved" type="button" class="secondary">I've saved it</button></div>
+    </section>
+    <section id="pending" hidden aria-label="Unconfirmed post"><h2>Pending post</h2><p>Your original request is saved, including its tags and posting ID. Checking it may finish posting it. Edits in the composer are a separate draft.</p><pre id="pending-text"></pre><p id="pending-context"></p><button id="resolve" type="button">Check pending post</button><button id="discard-pending" type="button" hidden>Keep unresolved and continue</button></section>
+    <section id="unconfirmed" hidden aria-label="Saved unresolved requests"></section>
+    <p id="status" role="status" aria-live="polite">Loading site configuration and membership. You can write while you wait.</p>
+    <div id="progress" hidden><progress aria-label="Preparing and submitting your post"></progress><span id="elapsed" class="fine"></span></div>
+    <p id="timing" class="fine"></p>
+    <details id="recovery"><summary>Backup &amp; recovery</summary>
+      <section id="keep-access" hidden aria-labelledby="keep-access-title">
+        <h3 id="keep-access-title">Keep access to this credential</h3>
+        <div id="secret-row"><p class="fine">Save your recovery secret in a password manager. With it and the same X account, you can recover your credential in any browser. If this browser's data is cleared without this secret or a backup file, you cannot post with this account until the next 90-day period.</p>
+          <label for="saved-secret">Your recovery secret</label>
+          <div class="actions"><input id="saved-secret" type="password" readonly autocomplete="off" spellcheck="false" data-1p-ignore data-lpignore="true" data-bwignore><button id="show-secret" type="button" class="secondary">Show</button><button id="copy-secret" type="button" class="secondary">Copy</button></div></div>
+        <p class="fine">An encrypted backup file also keeps saved ID nicknames and drafts. Anyone with the file and its password can use your credential.</p>
+        <label for="password">Backup password (at least 12 characters)</label><input id="password" type="password" autocomplete="new-password" minlength="12">
+        <button id="export" type="button" class="secondary" disabled>Download encrypted backup</button>
+      </section>
+      <details id="restore"><summary id="restore-title">Restore a credential from another browser</summary>
+        <h3>With your recovery secret</h3>
+        <label for="recovery-secret">Recovery secret</label><input id="recovery-secret" type="password" autocomplete="off" spellcheck="false" data-1p-ignore data-lpignore="true" data-bwignore>
+        <button id="recover-server" type="button" class="secondary" disabled>Recover with X</button>
+        <h3>Or with an encrypted backup file</h3>
+        <label for="backup-file">Backup file</label><input id="backup-file" type="file" accept=".json,application/json">
+        <label for="restore-password">Backup password</label><input id="restore-password" type="password" autocomplete="off">
+        <button id="import" type="button" class="secondary" disabled>Restore backup</button>
+      </details>
+      <p class="fine">Reset this browser clears its credential, drafts, saved IDs and history checkpoint. Download a backup first if you want to keep them. <button id="reset-browser" type="button" class="secondary">Reset this browser</button></p>
+    </details>
+    <details id="debug"><summary>Debug log</summary><p class="fine">Includes the last 100 credential operations and their durations in this page. Excludes post text, identities, credentials, proofs and URLs. Nothing is uploaded automatically. Review before sharing.</p><button id="export-debug" type="button" class="secondary">Download debug log</button><button id="clear-debug" type="button" class="secondary">Clear debug log</button><button id="reset-downloads" type="button" class="secondary">Restart credential engine</button><p class="fine">Restarts the worker while preserving your credential, draft and posting IDs. Browser HTTP caching is unchanged. This engine has no separate proving-parameter download.</p></details>
+    <footer><a href="https://github.com/wakamex/aipocalypse" rel="noreferrer">Source: Aipocalypse</a> · <a href="https://github.com/wakamex/zkryptium" rel="noreferrer">Cryptography: ZKryptium</a> · <a href="/how-it-works.html">How it works</a> · <a id="archive">Public proof archive index</a></footer>
+  </main>
+  <script type="module" src="/app.mjs"></script>
+</body>
+</html>

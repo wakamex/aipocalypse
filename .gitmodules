@@ -1,0 +1,3 @@
+[submodule "protocol/zkryptium/vendor"]
+	path = protocol/zkryptium/vendor
+	url = git@github.com:wakamex/zkryptium.git

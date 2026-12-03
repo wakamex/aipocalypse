@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>BBS local prototype</title><style>
+body{font:16px system-ui;margin:1rem;line-height:1.5}input,select,button,textarea{font:inherit;margin:.3rem;padding:.4rem}textarea{display:block;width:95%;min-height:6rem}article{border-top:1px solid #999;padding:1rem 0}label{display:inline-block}#status{min-height:2rem}code{overflow-wrap:anywhere}section{margin:1rem 0}button:disabled{opacity:.5}
+</style></head><body><h1>Aipocalypse BBS browser prototype</h1><p>Local synthetic login only. This is a review fixture, not the deployed forum.</p>
+<p id="status" role="status" aria-live="polite">Loading credential library...</p>
+<section><label>Demo account <select id="account"><option>alice</option><option>bob</option><option>ineligible</option></select></label><button id="enroll" disabled>Verify / renew</button><button id="recover" disabled>Recover from server</button>
+<label>Recovery secret <input id="unlock" type="password" autocomplete="off" size="40"></label><p>Save the recovery secret separately in your password manager. The server never receives it. Server recovery restores the holder secret; export an updated packet to preserve your local draft and ID selections.</p>
+<button id="export" disabled>Export encrypted recovery packet</button><label>Import packet <input id="import" type="file" accept="application/json"></label><button id="clear">Clear this browser</button></section>
+<section><button id="refresh">First page / verify archive</button><button id="next-page" hidden>Next page</button><button id="archive">Download this public archive page</button><p id="archive-status"></p><div id="posts"></div></section>
+<section><label>Board <select id="board"><option>agi</option><option>mnm</option><option>puc</option><option>off</option></select></label><button id="new-thread">New thread</button><span id="thread"></span>
+<label>Posting ID <select id="id-mode"><option value="thread">ID for this thread</option><option value="saved">Saved ID</option></select></label><label>ID slot <input id="id-slot" type="number" min="0" max="999999999" value="0"></label><button id="new-id">New ID</button>
+<div id="tags" hidden></div><textarea id="text" placeholder="Write a post"></textarea><button id="post" disabled>Post</button><button id="retry" hidden>Retry exact pending post</button><button id="discard" hidden>Copy to draft and keep original</button><div id="unconfirmed"></div></section>
+<script type="module" src="./app.mjs"></script></body></html>

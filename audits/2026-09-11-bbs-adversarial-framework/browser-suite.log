@@ -1,0 +1,95 @@
+
+> test:bbs:browser
+> node prototype/bbs/test/browser.mjs && node prototype/bbs/test/release-browser.mjs
+
+(node:190267) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+chromium: fresh browser rejects a different forum identifier
+chromium: fresh browser rejects a valid replacement issuer key, vocabulary substitution and a non-calendar epoch before enrollment
+chromium: malformed recovery secret does not persist a partial issuance request
+chromium: blank composer signup; lost issuance response survives reload and exact retry; private values omitted from wire
+chromium: selective tags; same-thread ID; rolled ID; saved ID across threads
+chromium: lost acceptance response and server restart preserve exact pending request without duplicate post
+chromium: encrypted packet restores credential and saved ID at a new origin in a clean browser context
+chromium: definitively rejected expired request returns to draft
+chromium: malformed renewal secret leaves the old issuance and vault intact
+chromium: interrupted renewal backup imports; completing renewal preserves saved ID
+chromium: server recovery after epoch boundary restores holder secret and original thread ID through renewal
+The request id "/code/aipocalypse-public/private/bbs-file-test-LGs7ju/guard.sqlite" is outside of Vite serving allow list.
+The request id "/code/aipocalypse-public/private/bbs-file-test-LGs7ju/guard.sqlite" is outside of Vite serving allow list.
+The request id "/tmp/aip-bbs-browser-K4izxz/state.sqlite" is outside of Vite serving allow list.
+chromium: public archive verifies across epochs and omits account, issuance commitment and secrets; private paths denied
+chromium: archive cursor rejects invalid inputs; next-page navigation verifies proofs and replaces the bounded visible page
+firefox: fresh browser rejects a different forum identifier
+firefox: fresh browser rejects a valid replacement issuer key, vocabulary substitution and a non-calendar epoch before enrollment
+firefox: malformed recovery secret does not persist a partial issuance request
+firefox: blank composer signup; lost issuance response survives reload and exact retry; private values omitted from wire
+firefox: selective tags; same-thread ID; rolled ID; saved ID across threads
+firefox: lost acceptance response and server restart preserve exact pending request without duplicate post
+firefox: encrypted packet restores credential and saved ID at a new origin in a clean browser context
+firefox: definitively rejected expired request returns to draft
+firefox: malformed renewal secret leaves the old issuance and vault intact
+firefox: interrupted renewal backup imports; completing renewal preserves saved ID
+firefox: server recovery after epoch boundary restores holder secret and original thread ID through renewal
+The request id "/code/aipocalypse-public/private/bbs-file-test-5BgkpK/guard.sqlite" is outside of Vite serving allow list.
+The request id "/code/aipocalypse-public/private/bbs-file-test-5BgkpK/guard.sqlite" is outside of Vite serving allow list.
+The request id "/tmp/aip-bbs-browser-AMcIqO/state.sqlite" is outside of Vite serving allow list.
+firefox: public archive verifies across epochs and omits account, issuance commitment and secrets; private paths denied
+firefox: archive cursor rejects invalid inputs; next-page navigation verifies proofs and replaces the bounded visible page
+[
+  {
+    "browser": "chromium",
+    "version": "145.0.7632.6",
+    "checks": [
+      "fresh browser rejects a different forum identifier",
+      "fresh browser rejects a valid replacement issuer key, vocabulary substitution and a non-calendar epoch before enrollment",
+      "malformed recovery secret does not persist a partial issuance request",
+      "blank composer signup; lost issuance response survives reload and exact retry; private values omitted from wire",
+      "selective tags; same-thread ID; rolled ID; saved ID across threads",
+      "lost acceptance response and server restart preserve exact pending request without duplicate post",
+      "encrypted packet restores credential and saved ID at a new origin in a clean browser context",
+      "definitively rejected expired request returns to draft",
+      "malformed renewal secret leaves the old issuance and vault intact",
+      "interrupted renewal backup imports; completing renewal preserves saved ID",
+      "server recovery after epoch boundary restores holder secret and original thread ID through renewal",
+      "public archive verifies across epochs and omits account, issuance commitment and secrets; private paths denied",
+      "archive cursor rejects invalid inputs; next-page navigation verifies proofs and replaces the bounded visible page"
+    ],
+    "errors": []
+  },
+  {
+    "browser": "firefox",
+    "version": "146.0.1",
+    "checks": [
+      "fresh browser rejects a different forum identifier",
+      "fresh browser rejects a valid replacement issuer key, vocabulary substitution and a non-calendar epoch before enrollment",
+      "malformed recovery secret does not persist a partial issuance request",
+      "blank composer signup; lost issuance response survives reload and exact retry; private values omitted from wire",
+      "selective tags; same-thread ID; rolled ID; saved ID across threads",
+      "lost acceptance response and server restart preserve exact pending request without duplicate post",
+      "encrypted packet restores credential and saved ID at a new origin in a clean browser context",
+      "definitively rejected expired request returns to draft",
+      "malformed renewal secret leaves the old issuance and vault intact",
+      "interrupted renewal backup imports; completing renewal preserves saved ID",
+      "server recovery after epoch boundary restores holder secret and original thread ID through renewal",
+      "public archive verifies across epochs and omits account, issuance commitment and secrets; private paths denied",
+      "archive cursor rejects invalid inputs; next-page navigation verifies proofs and replaces the bounded visible page"
+    ],
+    "errors": []
+  }
+]
+(node:190266) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+vite v7.3.6 building client environment for production...
+transforming...
+✓ 10 modules transformed.
+rendering chunks...
+computing gzip size...
+../../tmp/bbs-static-browser-utfK4O/build/assets/worker-C5xIQBSl.js      0.45 kB
+../../tmp/bbs-static-browser-utfK4O/build/prototype/bbs/index.html       2.63 kB │ gzip: 1.23 kB
+../../tmp/bbs-static-browser-utfK4O/build/assets/index-BYo-N0RE.js      27.55 kB
+../../tmp/bbs-static-browser-utfK4O/build/assets/bbs-CD9TiNzl.js     8,154.68 kB
+../../tmp/bbs-static-browser-utfK4O/build/assets/index-CXcMZTSo.js      12.97 kB │ gzip: 5.04 kB
+✓ built in 2.92s
+chromium: compiled static release boots and a clean browser rejects a substituted valid issuer key before enrollment
+firefox: compiled static release boots and a clean browser rejects a substituted valid issuer key before enrollment

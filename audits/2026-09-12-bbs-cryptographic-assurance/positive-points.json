@@ -1,0 +1,23 @@
+{
+  "checked_at": "2026-09-12T04:29:54.880Z",
+  "node": "v22.22.2",
+  "source_crate": "ark-bls12-381 0.4.0",
+  "results": [
+    {
+      "file": "g1_compressed_valid_test_vectors.dat",
+      "sha256": "8acaa1d512b4cf96f4740e4c9afc19ba4618d48fe251c452a19382395bcd0929",
+      "vectors": 1000,
+      "accepted_nonidentity": 999,
+      "rejected_identity": 1,
+      "mismatches": 0
+    },
+    {
+      "file": "g2_compressed_valid_test_vectors.dat",
+      "sha256": "b75bc2e41289adda41e448e56a1ea39b11009a27b02e8676c8b86defedc05deb",
+      "vectors": 1000,
+      "accepted_nonidentity": 999,
+      "rejected_identity": 1,
+      "mismatches": 0
+    }
+  ]
+}

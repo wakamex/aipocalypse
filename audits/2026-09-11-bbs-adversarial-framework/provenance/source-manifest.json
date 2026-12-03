@@ -1,0 +1,2575 @@
+{
+  "retrieved_at": "2026-09-12T03:10:43.033246+00:00",
+  "repositories": {
+    "crypto": "1929e47ad4d004c3bb99a14d0ce6223deb03c9e9",
+    "crypto-wasm": "45d488e0c9b8819e7d5a38724dcaca690dca5391",
+    "crypto-wasm-ts": "eb75c996c25deb985cf853a63d0f173f7e5413e5"
+  },
+  "crates": [
+    {
+      "name": "ark-bls12-381",
+      "version": "0.4.0",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "checksum": "c775f0d12169cba7aae4caeb547bb6a50781c7449a8aa53793827c9ec4abf488",
+      "dependencies": [
+        "ark-ec",
+        "ark-ff",
+        "ark-serialize",
+        "ark-std"
+      ],
+      "url": "https://static.crates.io/crates/ark-bls12-381/ark-bls12-381-0.4.0.crate",
+      "sha256_verified": "c775f0d12169cba7aae4caeb547bb6a50781c7449a8aa53793827c9ec4abf488",
+      "vcs": {
+        "git": {
+          "sha1": "a9a2abaae22cea82afbbbda6c8414d82dfef6a9b"
+        },
+        "path_in_vcs": "bls12_381"
+      }
+    },
+    {
+      "name": "ark-ec",
+      "version": "0.4.2",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "checksum": "defd9a439d56ac24968cca0571f598a61bc8c55f71d50a89cda591cb750670ba",
+      "dependencies": [
+        "ark-ff",
+        "ark-poly",
+        "ark-serialize",
+        "ark-std",
+        "derivative",
+        "hashbrown 0.13.2",
+        "itertools 0.10.5",
+        "num-traits",
+        "zeroize"
+      ],
+      "url": "https://static.crates.io/crates/ark-ec/ark-ec-0.4.2.crate",
+      "sha256_verified": "defd9a439d56ac24968cca0571f598a61bc8c55f71d50a89cda591cb750670ba",
+      "vcs": {
+        "git": {
+          "sha1": "57be20e56a142b059bca05653961f8a9ca4f54ae"
+        },
+        "path_in_vcs": "ec"
+      }
+    },
+    {
+      "name": "ark-ff",
+      "version": "0.4.2",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "checksum": "ec847af850f44ad29048935519032c33da8aa03340876d351dfab5660d2966ba",
+      "dependencies": [
+        "ark-ff-asm",
+        "ark-ff-macros",
+        "ark-serialize",
+        "ark-std",
+        "derivative",
+        "digest",
+        "itertools 0.10.5",
+        "num-bigint",
+        "num-traits",
+        "paste",
+        "rustc_version",
+        "zeroize"
+      ],
+      "url": "https://static.crates.io/crates/ark-ff/ark-ff-0.4.2.crate",
+      "sha256_verified": "ec847af850f44ad29048935519032c33da8aa03340876d351dfab5660d2966ba",
+      "vcs": {
+        "git": {
+          "sha1": "57be20e56a142b059bca05653961f8a9ca4f54ae"
+        },
+        "path_in_vcs": "ff"
+      }
+    },
+    {
+      "name": "ark-serialize",
+      "version": "0.4.2",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "checksum": "adb7b85a02b83d2f22f89bd5cac66c9c89474240cb6207cb1efc16d098e822a5",
+      "dependencies": [
+        "ark-serialize-derive",
+        "ark-std",
+        "digest",
+        "num-bigint"
+      ],
+      "url": "https://static.crates.io/crates/ark-serialize/ark-serialize-0.4.2.crate",
+      "sha256_verified": "adb7b85a02b83d2f22f89bd5cac66c9c89474240cb6207cb1efc16d098e822a5",
+      "vcs": {
+        "git": {
+          "sha1": "57be20e56a142b059bca05653961f8a9ca4f54ae"
+        },
+        "path_in_vcs": "serialize"
+      }
+    },
+    {
+      "name": "ark-std",
+      "version": "0.4.0",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "checksum": "94893f1e0c6eeab764ade8dc4c0db24caf4fe7cbbaafc0eba0a9030f447b5185",
+      "dependencies": [
+        "num-traits",
+        "rand"
+      ],
+      "url": "https://static.crates.io/crates/ark-std/ark-std-0.4.0.crate",
+      "sha256_verified": "94893f1e0c6eeab764ade8dc4c0db24caf4fe7cbbaafc0eba0a9030f447b5185",
+      "vcs": {
+        "git": {
+          "sha1": "6b7081d0162f1d0b8d4934538a9916f03d9554b1"
+        },
+        "path_in_vcs": ""
+      }
+    },
+    {
+      "name": "bbs_plus",
+      "version": "0.21.0",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "checksum": "e009f7c07f8ffdd8d74155ede79f787ef87515af05ee3667d829b4345a159f26",
+      "dependencies": [
+        "ark-ec",
+        "ark-ff",
+        "ark-serialize",
+        "ark-std",
+        "digest",
+        "dock_crypto_utils 0.19.0",
+        "itertools 0.12.1",
+        "oblivious_transfer_protocols 0.8.0",
+        "schnorr_pok 0.19.0",
+        "secret_sharing_and_dkg 0.12.0",
+        "serde",
+        "serde_with",
+        "sha3",
+        "zeroize"
+      ],
+      "url": "https://static.crates.io/crates/bbs_plus/bbs_plus-0.21.0.crate",
+      "sha256_verified": "e009f7c07f8ffdd8d74155ede79f787ef87515af05ee3667d829b4345a159f26",
+      "vcs": {
+        "git": {
+          "sha1": "b3d5405b5bb769e18fffa691abe31f16385f768c"
+        },
+        "path_in_vcs": "bbs_plus"
+      }
+    },
+    {
+      "name": "bbs_plus",
+      "version": "0.22.0",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "checksum": "e9f40c9468765fad293468ddbcd2dc092bd42dfd76555def0b786aedbf4139d4",
+      "dependencies": [
+        "ark-ec",
+        "ark-ff",
+        "ark-serialize",
+        "ark-std",
+        "digest",
+        "dock_crypto_utils 0.20.0",
+        "itertools 0.12.1",
+        "oblivious_transfer_protocols 0.9.0",
+        "schnorr_pok 0.20.0",
+        "secret_sharing_and_dkg 0.13.0",
+        "serde",
+        "serde_with",
+        "sha3",
+        "zeroize"
+      ],
+      "url": "https://static.crates.io/crates/bbs_plus/bbs_plus-0.22.0.crate",
+      "sha256_verified": "e9f40c9468765fad293468ddbcd2dc092bd42dfd76555def0b786aedbf4139d4",
+      "vcs": {
+        "git": {
+          "sha1": "1929e47ad4d004c3bb99a14d0ce6223deb03c9e9"
+        },
+        "path_in_vcs": "bbs_plus"
+      }
+    },
+    {
+      "name": "blake2",
+      "version": "0.10.6",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "checksum": "46502ad458c9a52b69d4d4d32775c788b7a1b85e8bc9d482d92250fc0e3f8efe",
+      "dependencies": [
+        "digest"
+      ],
+      "url": "https://static.crates.io/crates/blake2/blake2-0.10.6.crate",
+      "sha256_verified": "46502ad458c9a52b69d4d4d32775c788b7a1b85e8bc9d482d92250fc0e3f8efe",
+      "vcs": {
+        "git": {
+          "sha1": "1f727ce37ff40fa0cce84eb8543a45bdd3ca4a4e"
+        },
+        "path_in_vcs": "blake2"
+      }
+    },
+    {
+      "name": "dock_crypto_utils",
+      "version": "0.19.0",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "checksum": "6fb365b0d007719e7e9a134f2cf729af3a168c01dcd863809b0b64e4e2a9c3d1",
+      "dependencies": [
+        "aead",
+        "ark-ec",
+        "ark-ff",
+        "ark-poly",
+        "ark-serialize",
+        "ark-std",
+        "digest",
+        "dock_merlin",
+        "hkdf",
+        "itertools 0.12.1",
+        "num",
+        "serde",
+        "serde_with",
+        "sha2",
+        "zeroize"
+      ],
+      "url": "https://static.crates.io/crates/dock_crypto_utils/dock_crypto_utils-0.19.0.crate",
+      "sha256_verified": "6fb365b0d007719e7e9a134f2cf729af3a168c01dcd863809b0b64e4e2a9c3d1",
+      "vcs": {
+        "git": {
+          "sha1": "b3d5405b5bb769e18fffa691abe31f16385f768c"
+        },
+        "path_in_vcs": "utils"
+      }
+    },
+    {
+      "name": "dock_crypto_utils",
+      "version": "0.20.0",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "checksum": "bf4966d4f0a09dd065ef2885aa125b99a733842861cff6d787e5aebb517771d3",
+      "dependencies": [
+        "aead",
+        "ark-ec",
+        "ark-ff",
+        "ark-poly",
+        "ark-serialize",
+        "ark-std",
+        "digest",
+        "dock_merlin",
+        "hkdf",
+        "itertools 0.12.1",
+        "num",
+        "serde",
+        "serde_with",
+        "sha2",
+        "zeroize"
+      ],
+      "url": "https://static.crates.io/crates/dock_crypto_utils/dock_crypto_utils-0.20.0.crate",
+      "sha256_verified": "bf4966d4f0a09dd065ef2885aa125b99a733842861cff6d787e5aebb517771d3",
+      "vcs": {
+        "git": {
+          "sha1": "1929e47ad4d004c3bb99a14d0ce6223deb03c9e9"
+        },
+        "path_in_vcs": "utils"
+      }
+    },
+    {
+      "name": "dock_merlin",
+      "version": "3.0.0",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "checksum": "f19d398293c9cb71dda798a521c7ffc5182d6222e0d66f731041755efaaa7ced",
+      "dependencies": [
+        "ark-serialize",
+        "ark-std",
+        "byteorder",
+        "keccak",
+        "rand_core",
+        "serde",
+        "zeroize"
+      ],
+      "url": "https://static.crates.io/crates/dock_merlin/dock_merlin-3.0.0.crate",
+      "sha256_verified": "f19d398293c9cb71dda798a521c7ffc5182d6222e0d66f731041755efaaa7ced",
+      "vcs": {
+        "git": {
+          "sha1": "334001c8c603bab6b55ee96e7638079226ea43ac"
+        },
+        "path_in_vcs": "merlin"
+      }
+    },
+    {
+      "name": "getrandom",
+      "version": "0.2.12",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "checksum": "190092ea657667030ac6a35e305e62fc4dd69fd98ac98631e5d3a2b1575a12b5",
+      "dependencies": [
+        "cfg-if",
+        "js-sys",
+        "libc",
+        "wasi",
+        "wasm-bindgen"
+      ],
+      "url": "https://static.crates.io/crates/getrandom/getrandom-0.2.12.crate",
+      "sha256_verified": "190092ea657667030ac6a35e305e62fc4dd69fd98ac98631e5d3a2b1575a12b5",
+      "vcs": {
+        "git": {
+          "sha1": "f68a940b4dac78b49f00599aebd56c72284a92d9"
+        },
+        "path_in_vcs": ""
+      }
+    },
+    {
+      "name": "proof_system",
+      "version": "0.30.0",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "checksum": "3e5bdfe5c268d3d4a8996c337d8f29f2b841b4a03b105756d52bc2ae438d8250",
+      "dependencies": [
+        "aead",
+        "ark-ec",
+        "ark-ff",
+        "ark-groth16",
+        "ark-r1cs-std",
+        "ark-relations",
+        "ark-serialize",
+        "ark-std",
+        "bbs_plus 0.21.0",
+        "bulletproofs_plus_plus 0.5.0",
+        "chacha20poly1305",
+        "coconut-crypto 0.10.0",
+        "digest",
+        "dock_crypto_utils 0.19.0",
+        "dock_merlin",
+        "itertools 0.12.1",
+        "kvac 0.4.0",
+        "legogroth16 0.14.0",
+        "saver 0.17.0",
+        "schnorr_pok 0.19.0",
+        "serde",
+        "serde_with",
+        "short_group_sig 0.3.0",
+        "smc_range_proof 0.5.0",
+        "vb_accumulator 0.25.0",
+        "zeroize"
+      ],
+      "url": "https://static.crates.io/crates/proof_system/proof_system-0.30.0.crate",
+      "sha256_verified": "3e5bdfe5c268d3d4a8996c337d8f29f2b841b4a03b105756d52bc2ae438d8250",
+      "vcs": {
+        "git": {
+          "sha1": "b3d5405b5bb769e18fffa691abe31f16385f768c"
+        },
+        "path_in_vcs": "proof_system"
+      }
+    },
+    {
+      "name": "proof_system",
+      "version": "0.31.0",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "checksum": "c2f8d0c8e7ddd54bbf16bd2f9d7b9219b10f7b673b20336119a881782e16cd7a",
+      "dependencies": [
+        "aead",
+        "ark-ec",
+        "ark-ff",
+        "ark-groth16",
+        "ark-r1cs-std",
+        "ark-relations",
+        "ark-serialize",
+        "ark-std",
+        "bbs_plus 0.22.0",
+        "bulletproofs_plus_plus 0.6.0",
+        "chacha20poly1305",
+        "coconut-crypto 0.11.0",
+        "digest",
+        "dock_crypto_utils 0.20.0",
+        "dock_merlin",
+        "itertools 0.12.1",
+        "kvac 0.5.0",
+        "legogroth16 0.15.0",
+        "saver 0.18.0",
+        "schnorr_pok 0.20.0",
+        "serde",
+        "serde_with",
+        "short_group_sig 0.4.0",
+        "smc_range_proof 0.6.0",
+        "vb_accumulator 0.26.0",
+        "zeroize"
+      ],
+      "url": "https://static.crates.io/crates/proof_system/proof_system-0.31.0.crate",
+      "sha256_verified": "c2f8d0c8e7ddd54bbf16bd2f9d7b9219b10f7b673b20336119a881782e16cd7a",
+      "vcs": {
+        "git": {
+          "sha1": "1929e47ad4d004c3bb99a14d0ce6223deb03c9e9"
+        },
+        "path_in_vcs": "proof_system"
+      }
+    },
+    {
+      "name": "rand",
+      "version": "0.8.5",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "checksum": "34af8d1a0e25924bc5b7c43c079c942339d8f0a8b57c39049bef581b46327404",
+      "dependencies": [
+        "rand_chacha",
+        "rand_core"
+      ],
+      "url": "https://static.crates.io/crates/rand/rand-0.8.5.crate",
+      "sha256_verified": "34af8d1a0e25924bc5b7c43c079c942339d8f0a8b57c39049bef581b46327404",
+      "vcs": {
+        "git": {
+          "sha1": "937320cbfeebd4352a23086d9c6e68f067f74644"
+        },
+        "path_in_vcs": ""
+      }
+    },
+    {
+      "name": "rand_chacha",
+      "version": "0.3.1",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "checksum": "e6c10a63a0fa32252be49d21e7709d4d4baf8d231c2dbce1eaa8141b9b127d88",
+      "dependencies": [
+        "ppv-lite86",
+        "rand_core"
+      ],
+      "url": "https://static.crates.io/crates/rand_chacha/rand_chacha-0.3.1.crate",
+      "sha256_verified": "e6c10a63a0fa32252be49d21e7709d4d4baf8d231c2dbce1eaa8141b9b127d88",
+      "vcs": {
+        "git": {
+          "sha1": "98a0339f99ecfe0467b2829c329bd8b7525a1c21"
+        }
+      }
+    },
+    {
+      "name": "rand_core",
+      "version": "0.6.4",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "checksum": "ec0be4795e2f6a28069bec0b5ff3e2ac9bafc99e6a9a7dc3547996c5c816922c",
+      "url": "https://static.crates.io/crates/rand_core/rand_core-0.6.4.crate",
+      "sha256_verified": "ec0be4795e2f6a28069bec0b5ff3e2ac9bafc99e6a9a7dc3547996c5c816922c",
+      "vcs": {
+        "git": {
+          "sha1": "89a1336b934c68ddce548127c6f8afd910b35a18"
+        },
+        "path_in_vcs": "rand_core"
+      }
+    },
+    {
+      "name": "schnorr_pok",
+      "version": "0.19.0",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "checksum": "5f907855160d7c7583a91ecd43e7872a73753518964b66c8685c21654ca485dd",
+      "dependencies": [
+        "ark-ec",
+        "ark-ff",
+        "ark-serialize",
+        "ark-std",
+        "digest",
+        "dock_crypto_utils 0.19.0",
+        "serde",
+        "serde_with",
+        "zeroize"
+      ],
+      "url": "https://static.crates.io/crates/schnorr_pok/schnorr_pok-0.19.0.crate",
+      "sha256_verified": "5f907855160d7c7583a91ecd43e7872a73753518964b66c8685c21654ca485dd",
+      "vcs": {
+        "git": {
+          "sha1": "b3d5405b5bb769e18fffa691abe31f16385f768c"
+        },
+        "path_in_vcs": "schnorr_pok"
+      }
+    },
+    {
+      "name": "schnorr_pok",
+      "version": "0.20.0",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "checksum": "a166f138517fe7359112179cb075ec04fb845267dfefb1c7f71258c5a817af49",
+      "dependencies": [
+        "ark-ec",
+        "ark-ff",
+        "ark-serialize",
+        "ark-std",
+        "digest",
+        "dock_crypto_utils 0.20.0",
+        "serde",
+        "serde_with",
+        "zeroize"
+      ],
+      "url": "https://static.crates.io/crates/schnorr_pok/schnorr_pok-0.20.0.crate",
+      "sha256_verified": "a166f138517fe7359112179cb075ec04fb845267dfefb1c7f71258c5a817af49",
+      "vcs": {
+        "git": {
+          "sha1": "1929e47ad4d004c3bb99a14d0ce6223deb03c9e9"
+        },
+        "path_in_vcs": "schnorr_pok"
+      }
+    },
+    {
+      "name": "wasm-bindgen",
+      "version": "0.2.86",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "checksum": "5bba0e8cb82ba49ff4e229459ff22a191bbe9a1cb3a341610c9c33efc27ddf73",
+      "dependencies": [
+        "cfg-if",
+        "wasm-bindgen-macro"
+      ],
+      "url": "https://static.crates.io/crates/wasm-bindgen/wasm-bindgen-0.2.86.crate",
+      "sha256_verified": "5bba0e8cb82ba49ff4e229459ff22a191bbe9a1cb3a341610c9c33efc27ddf73",
+      "vcs": null
+    }
+  ],
+  "npm": [
+    {
+      "name": "@docknetwork/crypto-wasm",
+      "version": "0.33.0",
+      "metadata_url": "https://registry.npmjs.org/@docknetwork/crypto-wasm/0.33.0",
+      "dist": {
+        "shasum": "56c45659b9f5d54493048855a305c679adbfcfbe",
+        "tarball": "https://registry.npmjs.org/@docknetwork/crypto-wasm/-/crypto-wasm-0.33.0.tgz",
+        "fileCount": 74,
+        "integrity": "sha512-af3sOB2vJsJimu86PG+79Vbe4SJrTLbGd65on06Au2WyOnPXF4J2pPfSqKl+40vO6I43HaxUzeR23gt8WGEx5g==",
+        "signatures": [
+          {
+            "sig": "MEUCIQDWDnwEr+Ad9o6+q9i+6PGwcxRK7Y/jbIho41eYehP6lgIgez+9oSptwfqwfzhgbFthixkS7FoFxHwaSfDQGalOjis=",
+            "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA"
+          }
+        ],
+        "unpackedSize": 9098981
+      },
+      "gitHead": null,
+      "provenance": null,
+      "sha256": "acefbe9e5eb9117a583a9e1d02de7cc96cc6c19451b80e6553dd089fc0837176",
+      "files": [
+        {
+          "path": "CHANGELOG.md",
+          "sha256": "9035920da20464ad3598814ded8c07c4ace676842b8594e0e52039070ab4f5a4",
+          "installed_equal": true
+        },
+        {
+          "path": "LICENSE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a",
+          "installed_equal": true
+        },
+        {
+          "path": "README.md",
+          "sha256": "c0213dc81e20443160a70e632151bf6961f6e15a67149c70726f1ca869974057",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/accumulator_wasm.js",
+          "sha256": "8f17b4b418550526f37b6e4d98e9a8caf49c464362770defe95fcd87f9dc8af9",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/bbs_plus_wasm.js",
+          "sha256": "d1c3aaa50e064fd8bdb98de14298b63499efa72e952e22e1bb8c7d248a846716",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/bbs_wasm.js",
+          "sha256": "bb7cfc7202cd296c809a4d9d4e4e810909d7bb83c94bca99af33d798dca5189d",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/bdd16_kvac_wasm.js",
+          "sha256": "1dbd8150c765f0ad0de2596eb0354a183e8e3223296bc665888d0943c1495a97",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/bound_check_wasm.js",
+          "sha256": "9da40b251e496b2ea66840e652f99b966b87fb34aee26286cfa6d3cde381a10b",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/common.js",
+          "sha256": "d8abe12f3817eb58e08f307bfac47d96ea4279a6a87d1b97d07ebb686ff1c48b",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/composite_proof_system_wasm.js",
+          "sha256": "f07d0e1a0fe0ce2bfb10b3eb4eea43c70837511177d943fd4a777035dc52e0f0",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/dock_crypto_wasm.d.ts",
+          "sha256": "0dec54651b08c9260da8c96f2a3c569a13d7702e8257f6373e519bdf90292db7",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/dock_crypto_wasm.js",
+          "sha256": "9bc0a818dd16af5f98e9b8870ef3cb81940a6c640914285867ec3bb834ab848a",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/dock_crypto_wasm.js-e",
+          "sha256": "58a8d6c246d48921be6ef7a4bc389edbba59b37e43a59e0b3828ca385d5328c1",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/dock_crypto_wasm_bs64.js",
+          "sha256": "cb784ef521cb06986cb80f130f69962665cb745c3fccab704e7f73681254b9f7",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/dock_crypto_wasm_cjs.js-e",
+          "sha256": "6951ba3b95ff82de788e92ac41f5a56e26591170d42a372e4fdbb819df743b00",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/frost_dkg_wasm.js",
+          "sha256": "f21f837d1ad9b02dcaca22c1ce7abf44d3a0362da74e5300b0fe3277686c07a1",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/index.d.ts",
+          "sha256": "df9abf67d7dfaa0524688343e852df5dbeefd64b5d705b6521ba1641d04408e0",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/index.js",
+          "sha256": "88d06969281a5b125ed4cc3640cd1a1403081c266fb70d4574ea10bbce6459c5",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/index.web.js",
+          "sha256": "a76573131072324ca896063800ed65fc9a780b2f75a0c8e5424821b277f0ea65",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/init_wasm.js",
+          "sha256": "f0b19189a03c4124f645ceb1e98645a1a3105b7b588507d5aacc47f587ef5f71",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/kb_accumulator_wasm.js",
+          "sha256": "81bc12afa873186e5db7ccd506d1f10068a64eed1d33eb28e9ef76c56f997586",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/keyed_proof_wasm.js",
+          "sha256": "9507844e69f2f4b2a7e3cedeb1f5b8a3fb209636f379d1d97199072169df3a5f",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/legosnark_wasm.js",
+          "sha256": "6bd6c74ac2daaa9368cad18f30ddefc0deb1751eb0770f04f5dc7746a8f50451",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/ps_wasm.js",
+          "sha256": "c777d059e19eed86a3cd80e35d019f173d7f88da851de117ccaaa7b689e61d84",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/r1cs_wasm.js",
+          "sha256": "5e7ea7e8ba25e7789481cfe6a15106510764c6fc39de23ef3c7e597962974d95",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/saver_wasm.js",
+          "sha256": "772df48ac57660b886224884afdef5adefe4ee1f7aef815d6676a98eb4a3006e",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/setup_params_wasm.js",
+          "sha256": "a32a697d2699cdd5cc40e8a0bad21409924e74b8999c14745aa345bc37c81a50",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/threshold_sig_wasm.js",
+          "sha256": "98613d165cd9c238435914efa9873fb23b459065a0aee2c5c3ddcf9254b8e622",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/type_declarations/accumulator.d.ts",
+          "sha256": "cc75805e9c0ef4113810ccffc7486653c3cfacd57d5681fb9ab04cf7147305b1",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/type_declarations/bbs.d.ts",
+          "sha256": "d647d301c019ba9bd17dfab3e98ef91fac6699b1ed2ac7764423f2498416a288",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/type_declarations/bbs_plus.d.ts",
+          "sha256": "2c35473164c3a02997d0122ba2f6854c14c83ae3b4a8e135f04e16e17e046262",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/type_declarations/bdd16_kvac.d.ts",
+          "sha256": "ed7cd421f3540539fd844ddf73abd366023795e401b30c0092b30392f905a5f1",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/type_declarations/bound_check.d.ts",
+          "sha256": "55a677d3f2fe1a25b9409bde8f1bbeb33bafae3d85f24612d119bdaa6d069f0c",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/type_declarations/composite_proof_system.d.ts",
+          "sha256": "7d968d9824b9292f8a082554955abe706cae7bab4380f65e89223eabedcca65c",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/type_declarations/frost_dkg.d.ts",
+          "sha256": "1aa602a393198e654b0deb505de8aef9626d99fa6b15406ea0767e970e4fdc86",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/type_declarations/index.d.ts",
+          "sha256": "bb54be1833dc694f2e6b85a64e67141ab755cdcb5e3acd90f16fd3b3e65b7a3b",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/type_declarations/kb_accumulator.d.ts",
+          "sha256": "fe4fc1cbed584ff2e8876feb7b8ff0c5ee4b961fa4aa2b7bfc1581b1a421456a",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/type_declarations/keyed_proof.d.ts",
+          "sha256": "b3ea530f49d2f51c4a1f1502892052f104e3755e195bb9d6f348f33afaf1d0f1",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/type_declarations/legosnark.d.ts",
+          "sha256": "ecd2d20f898eca73a0f4fe3d37220a6c82f822defefd06ab754019e87b7cba0c",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/type_declarations/ps.d.ts",
+          "sha256": "ad2cf22ee0979f6165313c55d567e11223fe0a7f21d10f6b0bfbdc4492a445bd",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/type_declarations/r1cs.d.ts",
+          "sha256": "71b45bfd107aa69b51b7dab63b4c2e67d3d522538e0c61017686b838d0ed1114",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/type_declarations/saver.d.ts",
+          "sha256": "67e18cbd5b6c111b4a7f6bbacdf174ef79102def5d534c0bb266864b9f84d893",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/type_declarations/setup_params.d.ts",
+          "sha256": "80366e14425b61dd188334060e47d9bf5965d942592a3e12f7ab54099e8a20df",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/type_declarations/threshold_sig.d.ts",
+          "sha256": "009a3c19b4659d498181e86297ff4577b3a8eea1c174ad4d1e4f7eff0ffa9d3d",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/type_declarations/util.d.ts",
+          "sha256": "2d481f692dabff46bf0297ffbc9886b73f7eb02b1100ea516da147b6630701c4",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/types/BbsPlusPoKSigProof.ts",
+          "sha256": "3ab3cd56ce63bbe744cf8920a5f987e09e5e9bfea4ef56d14bc247fac4486ed3",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/types/BbsPlusPoKSigProtocol.ts",
+          "sha256": "ab4066f829a8f3cffcbd769c0f0ec136f7df9350c9ac7c3142348bbe35e59d4a",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/types/BbsPlusSig.ts",
+          "sha256": "95dc1762153e62007fdc2793b0bb00dda9b89ab6896cb9d7394866fbdaa51355",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/types/BbsPlusSigParams.ts",
+          "sha256": "fe86504ba2f1d3d6b12f9977ce7fb87f5bb8a67bb6ef9994dee5e4c1d42abbf8",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/types/BbsPoKSigProof.ts",
+          "sha256": "5a0b391ac82b4f2a89dd8bf95f3a684bf4264909e98a25e926d31f06cf972bb3",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/types/BbsPoKSigProtocol.ts",
+          "sha256": "0c4e37ce75f1669e5bcf1d5fa0e8c65dda1cf5e41353a4abcd7d11b1dca4409a",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/types/BbsSig.ts",
+          "sha256": "e37f52c5a603d7729686c1a99ecf23a59d21b5cc361ef981695337e21a7f93fc",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/types/BbsSigParams.ts",
+          "sha256": "57c472555b24c2cefc6ae82204d92851e298785e3ba8f5c9a83ba794df2b071c",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/types/Bddt16MacParams.ts",
+          "sha256": "75f7c30c6499c8e0a38497e78a6182389b5f935ea5ee9a5908d7795a8aed3ad9",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/types/IKBUniversalAccumulator.ts",
+          "sha256": "014d13f8f0beaddc4d0e073eaedd76ec71130af8b3cf96c33f16ba45aafa3634",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/types/IKeypair.ts",
+          "sha256": "ff5e2f3124fdd52c0faa65e1afe277f5b557a1486cfa240b0ad39148aa1415d2",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/types/INonMembershipWitness.ts",
+          "sha256": "69d90d195819a6d9db3ff6c8fa45460aeb247d5275920a0b3aa901daf9967658",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/types/IUniversalAccumulator.ts",
+          "sha256": "a4febf3b9f6ee2bd392f81de50d97cdfaf25f5418dfe05af981c00af240eb347",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/types/PSCommitMessage.ts",
+          "sha256": "b088f12bd3c830c7d6d521bd957e96bdf143032ddcb131ef365f373f83268af2",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/types/PSCommitmentOrMessage.ts",
+          "sha256": "1efbc773ae3085acf4d3597f02d9f574ee06af3d1dcc2e3ff35f1b4f8f400293",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/types/PSPoKSigProof.ts",
+          "sha256": "77b95ce8770e83960fd15a0cd0c6f52549889e4a90b2b4216f65abea5de483aa",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/types/PSPoKSigProtocol.ts",
+          "sha256": "5d8eddc9e782f5dbf722ab21d5247ae6ea3c03145cfa59ae6feca524bf32fb17",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/types/PSSig.ts",
+          "sha256": "529429103be4594872cd71c9fae5da4074b16b5a583b41072b61a858421387da",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/types/PSSigParams.ts",
+          "sha256": "7c474f6f3c0d16e64888dbf80e070b87125bf79017f92923954730825a476de4",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/types/R1CS.ts",
+          "sha256": "3bb7ed077053742d698aea2c95b771bb725feba534e20ad1333f902a1c5a1927",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/types/VerifyResult.ts",
+          "sha256": "5681b199037c625a68908c2508cf1e180e1fc3011e87ad86499513963b0d05d5",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/types/index.ts",
+          "sha256": "33901bc0c29d958227e33c33e79c05181bdd48aa23fcd07b323b3981c985ffe7",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/util_wasm.js",
+          "sha256": "f695d209accb5931174fa0742c5b39efa5d2c4caf5b98d082e87b79039dcea47",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/wasm_module.js",
+          "sha256": "c3de7210ee5bdf6b9367c217ac3a4484863dcaefeded2c78222e86333c6a5e49",
+          "installed_equal": true
+        },
+        {
+          "path": "package.json",
+          "sha256": "0839ad48812526d677bf4112443af92b57f09eeac9e0d95b5f9dbce70638fe7c",
+          "installed_equal": true
+        }
+      ],
+      "installed_differences": []
+    },
+    {
+      "name": "@docknetwork/crypto-wasm-ts",
+      "version": "0.67.0",
+      "metadata_url": "https://registry.npmjs.org/@docknetwork/crypto-wasm-ts/0.67.0",
+      "dist": {
+        "shasum": "6cb748ba107523fdb3b3770a4126d8fe74f0676c",
+        "tarball": "https://registry.npmjs.org/@docknetwork/crypto-wasm-ts/-/crypto-wasm-ts-0.67.0.tgz",
+        "fileCount": 349,
+        "integrity": "sha512-S2QC10XTe7RbK/OfvFo3PHh98m/576E3XAGJWhoabc3w7nz5bgrBacEwsBsZqnZ4ttiB7/HLyDVnSD0OCTelrA==",
+        "signatures": [
+          {
+            "sig": "MEYCIQC+SstEraKgGcE1O9/5XWERq4JiEzg6eglrpf/HdtutwwIhAI6a9yY/y/fiqUoC9lQdMAL7PUSCqJMC3GZwBlErWbTF",
+            "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA"
+          }
+        ],
+        "unpackedSize": 1574785
+      },
+      "gitHead": null,
+      "provenance": null,
+      "sha256": "2d09ab2df8c04cf16d1ca1461e6b843f0f7148d523409d09c8054b149b192a42",
+      "files": [
+        {
+          "path": "LICENSE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a",
+          "installed_equal": true
+        },
+        {
+          "path": "README.md",
+          "sha256": "0a4a0813f2fcca531701fa42c67e14e5d9b62c905a007af7b840c0c22774791b",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/ICompressed.d.ts",
+          "sha256": "9323c8d86ed8ff7a5575b96ecf19bd2b26e36e3bbe87346024e6ee4560550107",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/ICompressed.d.ts.map",
+          "sha256": "31f9a732657b12cd95242669937f5912597de4fc5ef36142994e964daa7d7798",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/ICompressed.js",
+          "sha256": "ac83b447318938e5697f857614b581adaf6e0468eab3154a7c3055175e12593c",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/ICompressed.js.map",
+          "sha256": "f83c1490d3b80417c217aaa5bf7cc7d90de4bcb3e3afe729e3c334be6202e795",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/Pseudonym.d.ts",
+          "sha256": "3b658af97e604a426b61ee79239eb255d0ef0e26f84ee9e2b16ec2d74f5f821f",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/Pseudonym.d.ts.map",
+          "sha256": "8a6b98d9f717fc58b18b0aa3142c356236b0ca89a144eac13ce5826d109ba86e",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/Pseudonym.js",
+          "sha256": "15a7906900c13ad344626ea9b9f81f00233ef1578fab8863534b7bc3d451a247",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/Pseudonym.js.map",
+          "sha256": "02d17ff505ffc5a979a7c71d54c3e438f92250408c42da992aab152798a0aec8",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/accumulator/IAccumulatorState.d.ts",
+          "sha256": "ede0579b07a183b6ab750461faa6e56628cb6da11bdd92a4a44bdac94a2c6d70",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/accumulator/IAccumulatorState.d.ts.map",
+          "sha256": "3fcfc3f80fd4eaf4f9230fca9044ce36bf26ecc56f8c0ac8817a32269a340ea3",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/accumulator/IAccumulatorState.js",
+          "sha256": "71936d019dae8c7afbcaa0a3aed3dce7e098aefa0882563444767dfbfb74097c",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/accumulator/IAccumulatorState.js.map",
+          "sha256": "1558ea599ba421e5d8193b7446348eb2f0f54a649dcca1a209b953091217a43f",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/accumulator/IInitialElementsStore.d.ts",
+          "sha256": "096318b085bf26e1330b234aab94fccffabccd218ee09127a6ebb96d3e1b8e7b",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/accumulator/IInitialElementsStore.d.ts.map",
+          "sha256": "eb820eb99fb88bfe9318b54a1550b220fe74e61cac4927ef0234e06335e8d7c6",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/accumulator/IInitialElementsStore.js",
+          "sha256": "4ced921a1c8cfb2909dedfb98eef27375cba59086484bf69984ada35141830bf",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/accumulator/IInitialElementsStore.js.map",
+          "sha256": "8a620f3da500995d827ef64b961c32ea9fba7a47b50f4dad7656017b6d628e61",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/accumulator/accumulator.d.ts",
+          "sha256": "8dee49512c48d680a55dcff220054632266bd064ee3e869a75aa3b68efe47423",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/accumulator/accumulator.d.ts.map",
+          "sha256": "74dd194a4c37cb67cb3717399ce14d467bb0baa76b108975475a7cfc0716ce72",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/accumulator/accumulator.js",
+          "sha256": "d031d600b14cc2334d272e93d7b4ee343843b209aae8e735358e881e1af256fb",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/accumulator/accumulator.js.map",
+          "sha256": "8809f3029f4f7ba93434780a9ea80ed213a530551309d18105dbffa6e780d0a8",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/accumulator/accumulatorWitness.d.ts",
+          "sha256": "1579d3d1f70646ace2e89f52836914dbf2ff530579921d5ccc6de15d7ce7b390",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/accumulator/accumulatorWitness.d.ts.map",
+          "sha256": "45f8e42ec891b602c5a476285c9997823bd573c760577488d005ddfa2b6a0ff3",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/accumulator/accumulatorWitness.js",
+          "sha256": "4f6eae3c2014b49f0d7e7c5143349723b8d4494fab8c3655fbccc6408b8c9c42",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/accumulator/accumulatorWitness.js.map",
+          "sha256": "82cb10b8d27fea2187466c619f9e9a8a269e8f3a5f1a643efe17e65e0dfe366c",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/accumulator/in-memory-persistence.d.ts",
+          "sha256": "70ede93d02ccf558900b4fe288f9b47da76ed24efcf3f1233ec4200f8eddd0eb",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/accumulator/in-memory-persistence.d.ts.map",
+          "sha256": "2d0c327586c49f7bea52d81841bb29c9ee62c8d10d7273a93cae57972a6d4c85",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/accumulator/in-memory-persistence.js",
+          "sha256": "39e068ff191067f5496519a4e5c286cb21c8b1269e756dad0703087cbc11f728",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/accumulator/in-memory-persistence.js.map",
+          "sha256": "da4c8ecbe9195e21e97609137cbf5d3bfb677871f2e58701c6e05f00623b3af7",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/accumulator/index.d.ts",
+          "sha256": "0e7a8f767632b27c8fdc2b9b41ff5ea13139a2373d5eb6b2feb41528839e2bc9",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/accumulator/index.d.ts.map",
+          "sha256": "f54b24bc204f103e7e4d13b83524d284183cdb97dc663389a58016f7161d45ca",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/accumulator/index.js",
+          "sha256": "089af77bf0b886a2fda2842fa41944d5cea92a6f8353dd7e23a601f0cd696b99",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/accumulator/index.js.map",
+          "sha256": "25789742c6d9397bcd645ed62707ec5056afd7c11668b23aa504eeeeb4012e25",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/accumulator/kb-acccumulator-witness.d.ts",
+          "sha256": "c2532fddff4978d0cae5e989d7bfc9226f6dc8c1eb0f9a5f82643b0afd017ac9",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/accumulator/kb-acccumulator-witness.d.ts.map",
+          "sha256": "e73be2650355fca4b3de12c7f8ae78293fb13df36227c1bf8da3a8d9b8d1f9a3",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/accumulator/kb-acccumulator-witness.js",
+          "sha256": "d54a4c78fe52f6d2822eeacd3536753124e9083c6bedd1b161fd904b2cdbf660",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/accumulator/kb-acccumulator-witness.js.map",
+          "sha256": "b91c4db0a5c96049d1a870a6489c403f37ee40bc4c41f9cb1dea660d6efda1f1",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/accumulator/kb-universal-accumulator.d.ts",
+          "sha256": "58b9bcaa043f702a6199708aa4fb18ff78705296fe35c887e8f0fb07d103647d",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/accumulator/kb-universal-accumulator.d.ts.map",
+          "sha256": "8cddc331a88cb5c7f9cc5b7852524a9df5e8777b20d7326e750c18a1faf7ede0",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/accumulator/kb-universal-accumulator.js",
+          "sha256": "530758e1ea63dc7ec661fad5f3a54a6e448b88efca7334553b9974a9c5443fdd",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/accumulator/kb-universal-accumulator.js.map",
+          "sha256": "bcb858a01ee70f6bb59bea262e0fa9613728708bcf4958addc269e6de1c8f02c",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/accumulator/params-and-keys.d.ts",
+          "sha256": "79ce77e7755f11b619a44986a542299871820b09843f70e734f13d8a1a03096a",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/accumulator/params-and-keys.d.ts.map",
+          "sha256": "be81165e6849f3f74c397772552ec36abdd2dc6e1c864176bf80d4a0f84724b1",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/accumulator/params-and-keys.js",
+          "sha256": "fe26495bd9adc2cf3f6747dbbd9e1761b159f83b5c2bef70435f6c476405de24",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/accumulator/params-and-keys.js.map",
+          "sha256": "3a67778b6c7acff4920e0c715c2d3c6c707412b333202ff7ee6389f645e1717e",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/accumulator/proof.d.ts",
+          "sha256": "f2b6412b27917d2d2872d985a6f410cc1e4a97e19211793d863efbd74f62fe82",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/accumulator/proof.d.ts.map",
+          "sha256": "cfb6ac14e897bc1ff06d0dc3e6a90211cee8cfff92c5e87352a2f15c755922e5",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/accumulator/proof.js",
+          "sha256": "7ae2dbf4f40835d8b7acf5bc9b15baabc254282bd97ca10e029ae9b04238d787",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/accumulator/proof.js.map",
+          "sha256": "8ccbba0c5a46af73d6a2313d5b10d44543bd749f6dddc14b7723b6db4bb37ff4",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/accumulator/witness-update-info.d.ts",
+          "sha256": "54e82ba0ba018a4b091d08f1d5ecc622cb9861c3e86df765dd1e11ce54da4e19",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/accumulator/witness-update-info.d.ts.map",
+          "sha256": "89f5d85cc5358655415bfbcddce762e0e8470f93fb9e26f945a26226874bbd14",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/accumulator/witness-update-info.js",
+          "sha256": "ce4e8df28ae7405ebbffd4fb57486bcfec1f8a83de383ef4459a58b35372caf7",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/accumulator/witness-update-info.js.map",
+          "sha256": "b1211a565a88217b9ee31cbae2937a1407d395a0ca32206593474152315f5b9a",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/anonymous-credentials/blinded-credential-builder.d.ts",
+          "sha256": "a2885812b95f7cc39d9940e41af35efd282ed29e95f401b24a937679eadcee5d",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/anonymous-credentials/blinded-credential-builder.d.ts.map",
+          "sha256": "42ab1a3c7cb952fb45222da1348fab7a89332a1ec42af15799edaf7cf33bfafb",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/anonymous-credentials/blinded-credential-builder.js",
+          "sha256": "b7d7de20aa39e7382d72236ea39c30ed1ae3739a4c1ef67ebcd0ada6cedc5660",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/anonymous-credentials/blinded-credential-builder.js.map",
+          "sha256": "e831dcb276ce473598a240e670b338ceefbb6fd709bcde58485f0a17a6c07557",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/anonymous-credentials/blinded-credential-request-builder.d.ts",
+          "sha256": "42f79012d7853c2444f408e51cafbca80ab6f0ecd0c8a14b14bac68e35722f82",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/anonymous-credentials/blinded-credential-request-builder.d.ts.map",
+          "sha256": "9a661982e23454aec7a54d9d3ff745664604f2d951bcd1c263f53f572d3072b3",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/anonymous-credentials/blinded-credential-request-builder.js",
+          "sha256": "a743526f7321aef513c042c6bcd6a11eae9fe0f3f2832d2e1060c135546369dd",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/anonymous-credentials/blinded-credential-request-builder.js.map",
+          "sha256": "fc99d5fb0047e72d14f0c8ce62ff513787a75a16376bb8733446eb1e1754b184",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/anonymous-credentials/blinded-credential-request.d.ts",
+          "sha256": "9b8c98e46f9afc9c48b7c0763c9f0faa016f9ac44534908798fb46887a6451f6",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/anonymous-credentials/blinded-credential-request.d.ts.map",
+          "sha256": "cf8d317333150aed77462cb7503b77e9fdbab612ab3d19957f0fb60eddfc2ee0",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/anonymous-credentials/blinded-credential-request.js",
+          "sha256": "f34d94c878c7cab23ad80d693af6eedda80383aea9550906188ee9456c830aeb",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/anonymous-credentials/blinded-credential-request.js.map",
+          "sha256": "71cd696133d7665b421941b7b8e1c51baecf38c8fbe0137352fc6f987f0989f9",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/anonymous-credentials/blinded-credential.d.ts",
+          "sha256": "0d7f1cae908d221e383c829374704b309777690663863a78043213a5bea896dc",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/anonymous-credentials/blinded-credential.d.ts.map",
+          "sha256": "b35171eabc6cfb308ef93adcec3b1b7a610903835ef84a9a02c10106e83534b0",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/anonymous-credentials/blinded-credential.js",
+          "sha256": "ebac039a59be1b0d66012439017cd2d008490d9d1e4577a33797cb0b8569d0bd",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/anonymous-credentials/blinded-credential.js.map",
+          "sha256": "aba91d075bf9a2d6778e7e111b4d621f3341b0f8a837185c2cdced2f30061e81",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/anonymous-credentials/credential-builder-common.d.ts",
+          "sha256": "b44d7a8eb7992ecfae06790e688714c7b6622cdf786fd3233f1fdc0a4359f04e",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/anonymous-credentials/credential-builder-common.d.ts.map",
+          "sha256": "53b9ecce06c1afaf241e5f160685d6cf0a8d4d0da7ed9a5b6fb7d7ae357e6939",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/anonymous-credentials/credential-builder-common.js",
+          "sha256": "51a8508dd61d7bb0a010eac3718a37ac1719be29f70023c55e9874e7a8a84b91",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/anonymous-credentials/credential-builder-common.js.map",
+          "sha256": "e97c2c3369f2efa927d8b7b9186fbc9da7b19926aa3286d11ad155eef8596b42",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/anonymous-credentials/credential-builder.d.ts",
+          "sha256": "b3cc6d6a5b56db3af1a635ad856c235348977a043cc9e923dee2281c09f34425",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/anonymous-credentials/credential-builder.d.ts.map",
+          "sha256": "2344338469e87c43996d5d460e1fec7168d58268fdda53558139047cc81de888",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/anonymous-credentials/credential-builder.js",
+          "sha256": "f7ba421a78f6710a412cee9623f8fd26687f938edb850ccfcfe6f50dfd14b4b0",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/anonymous-credentials/credential-builder.js.map",
+          "sha256": "3499df5e5a1c29d7074b5d39f6be34bec2a4545de4ee30864335098be7d01505",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/anonymous-credentials/credential-common.d.ts",
+          "sha256": "f081e386ea60605988649ef3317d82f6d33922df9324b2be9484671dfdbd1881",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/anonymous-credentials/credential-common.d.ts.map",
+          "sha256": "638c4a0df13b26916649eeda819acf613875ea5e5e684b5bd7d72f15b71f8a7a",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/anonymous-credentials/credential-common.js",
+          "sha256": "bb4d04cacda7375cee4622bbf81da786b7beffa1964cf51e812f4daa9801da41",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/anonymous-credentials/credential-common.js.map",
+          "sha256": "c09578a4810d78724b591019df6717eb99267abe131569088d27ea74a32af5d8",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/anonymous-credentials/credential.d.ts",
+          "sha256": "4d1c2bce2fd068ae51ca9a30779071f2e48712b36cf450f79daa269ece001381",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/anonymous-credentials/credential.d.ts.map",
+          "sha256": "e9a4c7937d53941a1479d1ef61ae1126094958ba9dfc914d01f3a3918ee67d1e",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/anonymous-credentials/credential.js",
+          "sha256": "28ae726796888d4a86c6b685fe283a78547b1e676857a51b46403557636c3859",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/anonymous-credentials/credential.js.map",
+          "sha256": "23ae2c5cd245878c2eceeb1c7986b8d44e0549116c49f84a58bbdffd83cc02c9",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/anonymous-credentials/index.d.ts",
+          "sha256": "f0015fbe31d1b7d8483abfcbaef4448db13290baa0b2778eb80866024950cf5f",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/anonymous-credentials/index.d.ts.map",
+          "sha256": "e2ac5370331a1bcb3aa1deb2b0e2bbf66cfe99011275c4c6831ff2b065eca3ef",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/anonymous-credentials/index.js",
+          "sha256": "685aff4b9590edc0519a0216f1d010701f134e870864aeaec8bcbe961a1aa53b",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/anonymous-credentials/index.js.map",
+          "sha256": "b3387dde00b6df0d8a474e650d536f7efc385d8f3ee2edc4b71c8786899d5cee",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/anonymous-credentials/keyed-proof.d.ts",
+          "sha256": "08446ecf6505b05cf01ecb589a7106ae63bd2b3ae1a787d1964ba7a4e212876e",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/anonymous-credentials/keyed-proof.d.ts.map",
+          "sha256": "459cf15bb9d36b3d7b9be9c4ba6f4caf6bde992909623ee44c20c7efa422c20e",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/anonymous-credentials/keyed-proof.js",
+          "sha256": "e992711ebb4cff7d13c3a0e5561f3bbd9ce6058d4c993c6c474fd75deffe6836",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/anonymous-credentials/keyed-proof.js.map",
+          "sha256": "5936b58afa2290043771dd79ec1ed3d64add4de7beaf468bef9869d2c67bd251",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/anonymous-credentials/presentation-builder.d.ts",
+          "sha256": "af82dfc653ff7074d1d26f28332712c237a28bde13402a38adaf6537100aafe7",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/anonymous-credentials/presentation-builder.d.ts.map",
+          "sha256": "5ed8ed87b4e118a865ab6e01adc2c2c545202de07067b7c87a8d634bdb87a34c",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/anonymous-credentials/presentation-builder.js",
+          "sha256": "e84f3ffdb8f127b1a327026939d185913e225b90a9901c667aff12d01440aa6a",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/anonymous-credentials/presentation-builder.js.map",
+          "sha256": "637f46afdaea3127d32fec05b92385bf06cfadd640978cdbfd9faa40f5deb8c1",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/anonymous-credentials/presentation-specification.d.ts",
+          "sha256": "6ccd30f0f414275371878e9751fe7d622fbe83e65640ff8623137cd02a28538d",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/anonymous-credentials/presentation-specification.d.ts.map",
+          "sha256": "857cc9091d2c9cf29ffa668e094cdc530b66f89beac3dbf927c71ab188a3fd70",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/anonymous-credentials/presentation-specification.js",
+          "sha256": "548cd51c20725d2e7608f9c7b88c8f7b8514de2be3d026e67047f6fcadc5ebe0",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/anonymous-credentials/presentation-specification.js.map",
+          "sha256": "bf74779a44561be142ce96eeab84999e9aea48a5a8fe8a4e9a08c72edd24d960",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/anonymous-credentials/presentation.d.ts",
+          "sha256": "7203a9e20e1f4fdfd0143854b1cfd039bb2f7901f7988c4395b15e240969e0f8",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/anonymous-credentials/presentation.d.ts.map",
+          "sha256": "64f80d1c38b9683b8bd11ffb4ae3c02b8ac76ccff05c8f56d6272e6a5fb4ab8a",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/anonymous-credentials/presentation.js",
+          "sha256": "be20034881b6ece0226af7480dd39353d6f2068b008acb4d582fa1d5241227bd",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/anonymous-credentials/presentation.js.map",
+          "sha256": "cea60e2cd5c583dfe02c67cab98b11d49f66a77a3a0a5b718c6088a273579f2a",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/anonymous-credentials/schema.d.ts",
+          "sha256": "ad472934d7b68470824dea341651d05e08422d8f484259ffdfc889bb50b6c64b",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/anonymous-credentials/schema.d.ts.map",
+          "sha256": "dfd1065a0e2452a24cfafd759b619d1343c486cc59f688261637080c5ba20462",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/anonymous-credentials/schema.js",
+          "sha256": "7cc3b047b6a56cf6afb58dd025bbe00a0cb59e869f544f60a9489e4b31ecbc22",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/anonymous-credentials/schema.js.map",
+          "sha256": "a7617042d4fa2481a82091e6dbae57b95497bb4795322fc44c970e531ee2bbe1",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/anonymous-credentials/setup-params-tracker.d.ts",
+          "sha256": "fcb65e2169d92e9836550e5865eee8165be65f3fc0ddcac9b57aa940eba7b70f",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/anonymous-credentials/setup-params-tracker.d.ts.map",
+          "sha256": "371b114fa3418fc2c5e83abdbbb49f593d5b3a96bec14de97cb741d2efc9c38b",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/anonymous-credentials/setup-params-tracker.js",
+          "sha256": "f86af3650e3d8370eaaa879c6c2dd7318de28fa52851b2de33c2cbb873ab12c6",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/anonymous-credentials/setup-params-tracker.js.map",
+          "sha256": "2283fb41a8144f67012085e4c4920168f341b3776286be0eba7581daabf66acf",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/anonymous-credentials/types-and-consts.d.ts",
+          "sha256": "775238491db73a0f2958182231a8f45f8cfd6e594bba722314d5c1e32af8fa47",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/anonymous-credentials/types-and-consts.d.ts.map",
+          "sha256": "c2e9b4d1538611299791decb9b0f06df2663a267729a731b95b028a6b0e0f584",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/anonymous-credentials/types-and-consts.js",
+          "sha256": "a2caa8bece824ed815dab6a7002e45d7f6bd2d9236ee3e78ce21ce27119a0bab",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/anonymous-credentials/types-and-consts.js.map",
+          "sha256": "1707d6b1b9a1b56cede24cc497aefd1048939905fff79443491a018ecdd31478",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/anonymous-credentials/util.d.ts",
+          "sha256": "4bb8a68b6f364126508b461c6fcc92b7f27ba677e4f135aab5cfa25245ad301c",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/anonymous-credentials/util.d.ts.map",
+          "sha256": "fb534e9e0db6a2884ea80f5bf2904a38a8708786a5c1fa84cd69d2790d46b3d1",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/anonymous-credentials/util.js",
+          "sha256": "b25bd43845edebd90bb543a274da3a710c1415200a325b72785ebc35c004ffab",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/anonymous-credentials/util.js.map",
+          "sha256": "c6240a972862eb5d68e570c6959c790f31fb4120d43e4680973b3b74b5344f1f",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/anonymous-credentials/versioned.d.ts",
+          "sha256": "b062cfc82b8544ce9cf91174bd1a8e7cebab6d1e90a4d905f3ea8c91df78d374",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/anonymous-credentials/versioned.d.ts.map",
+          "sha256": "7462eacc8f3b56858e87fc24c61e5e1e1dbab6a9f3feaede3b84e64893907d13",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/anonymous-credentials/versioned.js",
+          "sha256": "cc037d7bfc601b8578990899562398ffd28636cee95cd89c7ccc0aafdfcc8b7a",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/anonymous-credentials/versioned.js.map",
+          "sha256": "73bce5b71f166fa523641b5ce0e92ab71369bdf63b44a5204119135d00f8a94d",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/bbdt16-mac/index.d.ts",
+          "sha256": "a8911cdd589d2332c83b98b61540391c1c0fd5f4e9f63ad10acd8450c73368c0",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/bbdt16-mac/index.d.ts.map",
+          "sha256": "a871aace0b5fcdbb4f4f1f4a65567f906b8ad8f944035b6940a86a48a71fabcc",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/bbdt16-mac/index.js",
+          "sha256": "f1542abadd78c0ce2c810c225b4f16dfe7fa861c6c0396ec6b260763107883a3",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/bbdt16-mac/index.js.map",
+          "sha256": "957e24e244db0754746ac82af4d7954c2572b70778e50890edaa65f32312e696",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/bbdt16-mac/keys.d.ts",
+          "sha256": "527ca2793d071a12018350146ef55557a663a4d130ce091ad486dc1c238452ad",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/bbdt16-mac/keys.d.ts.map",
+          "sha256": "dd5112a3c1aebfb953b150256c604866572b23c277117b617a88207b82f496b7",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/bbdt16-mac/keys.js",
+          "sha256": "71ade60b3c02d3cff5c71d7f4ca2a0d3ed7231307d090c035a32e63e6224e9af",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/bbdt16-mac/keys.js.map",
+          "sha256": "0ef490339b0fc0109d24ee0bc6d8cfad24a879ae60321804a52a06288d406e10",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/bbdt16-mac/mac.d.ts",
+          "sha256": "92ab055a36cf5a3fcb1f1b6b742c1bd7dc5fa1e3f14da549be6fd5edd4f56436",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/bbdt16-mac/mac.d.ts.map",
+          "sha256": "15708ecd9acf91b509d38a230b5e932e2c83787cf68001941e4fcd3163bf862c",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/bbdt16-mac/mac.js",
+          "sha256": "84cb49611e5a5ac333b27c2abcbbf9853025c95583fd32ec1dd54b38d2d93936",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/bbdt16-mac/mac.js.map",
+          "sha256": "0359abfab5604f6e20ff95de87dec1e7d6f3dfa144b774c1cca8225753d36d0c",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/bbdt16-mac/params.d.ts",
+          "sha256": "ac34a7cf33ec313c6001c88e67938243ff63a4b93dba6d9ad308baba3c252bad",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/bbdt16-mac/params.d.ts.map",
+          "sha256": "fa79bd15fac9f634f95b283a44f615064965a3343b2a78ed086968a04808b631",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/bbdt16-mac/params.js",
+          "sha256": "2bd56711d0a7ef118985be10e08128007f7394371219ce32698032b90d61ec8a",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/bbdt16-mac/params.js.map",
+          "sha256": "dba5e1cd9378f090005265c127371db0024f0c6cc4e96151036607486c90768e",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/bbs/index.d.ts",
+          "sha256": "b479786ed4850253edbbc364dcc65983b2a39fe4bfe51c51bd784254eac1e3f9",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/bbs/index.d.ts.map",
+          "sha256": "ada5f3c696a961718b96f22271ae35eacb0081fdabe84b26480cd7fe4022249b",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/bbs/index.js",
+          "sha256": "f9fff8eab4237265751fcb4aedb7815a83265237a33289626bbe7abbfa7c3d08",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/bbs/index.js.map",
+          "sha256": "f968a37e6db101b13c71b827d1a361a85060c00fddb965c41d5ee137e134d9fd",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/bbs/keys.d.ts",
+          "sha256": "c4dcd2356672a3224beba96e142e9dd4d3aa72303fdb4e3e3836ac595f90b7bd",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/bbs/keys.d.ts.map",
+          "sha256": "05d59aa8c0661b70dcf31d26bf9f20984222ded27c32f3fc08e7df948b0535b6",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/bbs/keys.js",
+          "sha256": "73e968d47684e622880dc505b78ca2163661a7140867c220c8b4edb832084c70",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/bbs/keys.js.map",
+          "sha256": "f3d3704614243b270a6891cf35d580a87beaa3c04f7bea11bf20f49dcd261f09",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/bbs/params.d.ts",
+          "sha256": "af660a2a13283d6417e9517210226c542fb896863bba9fffc14f8593762b6fd2",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/bbs/params.d.ts.map",
+          "sha256": "1ef1e2abf92060e169d42cf958eb84900dd3cdc07561ae167ea72be858ceaacf",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/bbs/params.js",
+          "sha256": "604ff02423f0ec62ffc0e2c250a1aaa22a555d1b28c9b0e49fdeecee119a8023",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/bbs/params.js.map",
+          "sha256": "2a969ae874b13d89294b6c1f14e469ce6a1d7b91ab7ccb06bd25f02618733b3e",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/bbs/proof.d.ts",
+          "sha256": "c5553120321a21d172c17841fee363e9979fdd84c46ecde32f6c295ae9d1def3",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/bbs/proof.d.ts.map",
+          "sha256": "9da8649bc102a92874335c8e2983e7d90405e4c16c24cab53779f87b4f0934b5",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/bbs/proof.js",
+          "sha256": "07a72477a3590fbb54c5e42a5054533edbe0586b3396f43dc5c55615e628011a",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/bbs/proof.js.map",
+          "sha256": "a168d9ab63d148a59a7dc1518c760b5ff6c516259e4498a8090928c93bd331f9",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/bbs/signature.d.ts",
+          "sha256": "1c8791de64e2beff5b3c5b4f04552c6829fcb2a6b75f2d5206de64d439d59b77",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/bbs/signature.d.ts.map",
+          "sha256": "74011dd026f91fc4217d6ec33650a1853a3e3e45b9a0a4ff55da54497ee194bc",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/bbs/signature.js",
+          "sha256": "da0a5fb6b124dd8cd5de3256a2322a5b7a63ed7b203edc1df4dc3709cb2f4d2a",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/bbs/signature.js.map",
+          "sha256": "f61889a0e6175182d187514a2f28fc6d911d83524aab7a071769802ad7e01158",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/bbs-plus/index.d.ts",
+          "sha256": "f92dd136320786e103631cf2161dee9fce0561afe12c24a941c9e2a2496f3e3b",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/bbs-plus/index.d.ts.map",
+          "sha256": "2cbc0c094f60e8164be123fb31b7c00b124616dd10fd3faf56a61d799cfd6d93",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/bbs-plus/index.js",
+          "sha256": "f71f98a37ee46d926d0b795d24d04e923ba20dc9125ba713239ec073bb741559",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/bbs-plus/index.js.map",
+          "sha256": "6155d9ff1ea1ad042fabeeaac3b75b7deb376e1d91348d4d11e4058e4bf959f0",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/bbs-plus/keys.d.ts",
+          "sha256": "a097baaf14d275beb785a34e438df63d3a8c109a26154f51014f44a297209fa6",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/bbs-plus/keys.d.ts.map",
+          "sha256": "e84cc2eab973abad87b39617d8340583988393a443e294954fc8b613cafd2a70",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/bbs-plus/keys.js",
+          "sha256": "a03ca593dfcf25711906f38668592feaf96b78848c73c03940750ca6c2fa72bb",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/bbs-plus/keys.js.map",
+          "sha256": "374243a2fd04cb206e52fa44f2eadfcf05cf0da6ed5450b6e43caf60df4220af",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/bbs-plus/params.d.ts",
+          "sha256": "5dcbcd5d96f8c2dd6f9255c9a90e7172563590f7022c6b58cc83baedf8e573c1",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/bbs-plus/params.d.ts.map",
+          "sha256": "73a7fcb08e1df4544f7ffa2c48f3f329060cf88c93264711c129e3e41de184e5",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/bbs-plus/params.js",
+          "sha256": "f8335857cd49f695aff4023ef95c2e605d89057e6e89e3f3cdf6d400d60db5e2",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/bbs-plus/params.js.map",
+          "sha256": "78bf4ac8a55b5bf6eac46fb467d76c30224fbc6300492cccedd401feec4c9fdc",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/bbs-plus/proof.d.ts",
+          "sha256": "950ad3f6189f2ef76a12907e4703e3cc492d1cc2ae390f0fd64de45a97386830",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/bbs-plus/proof.d.ts.map",
+          "sha256": "d3806ce88fd654a8a25ad4bea1830b8775d0f543d50be6c7bd6f7695f309f4a1",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/bbs-plus/proof.js",
+          "sha256": "5ba65abc5911988961ad66990e898c8d618990eb7d2c62b275af1fe86031d3f3",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/bbs-plus/proof.js.map",
+          "sha256": "f02696b57621e221aededeb1d4f23e23e5be2296f9433cb46c1095049a7d506c",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/bbs-plus/signature.d.ts",
+          "sha256": "99cf6f4ffb436f0d633d48d9303e8242e5697c06f35a32bfc8d7bf5ca8753e02",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/bbs-plus/signature.d.ts.map",
+          "sha256": "745ecf8344d31a63fc2a221847b74b803ea69e694bfdb0919edcb8cefecd475c",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/bbs-plus/signature.js",
+          "sha256": "565d73f7b1305eba02e12f1538a4a32f9293433554f6325616cce4e794df90ea",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/bbs-plus/signature.js.map",
+          "sha256": "e19611f57646161f97c2c613bdfca7675fb522d220cfcd1dd4b43de81a3e7f67",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/bound-check/index.d.ts",
+          "sha256": "f961a9ae86517b42748c30cb8c3a516fe2b87e559db4623d43b4d2fcbb030eee",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/bound-check/index.d.ts.map",
+          "sha256": "2aa4b562496dcb8f1a6febfe6f707291a19aa97345445a3c526c5fdcd28ec57c",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/bound-check/index.js",
+          "sha256": "1a28c2af9f0d72cf3c747cd18f8fb99d820737af770b648a9bb18b40e1e7299b",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/bound-check/index.js.map",
+          "sha256": "271777a89f756094190891b90521405e8f10e9a3b48dd065bf8061ae8ea513a9",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/bytearray-wrapper.d.ts",
+          "sha256": "346583e5e8b3d7a81a49ec9f4a0e9f7b3b14585e4eaf56ea8314f87de9664b89",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/bytearray-wrapper.d.ts.map",
+          "sha256": "7d740783296535fdee57c256cc0785a245526b31ee018fd5ec8368d560dc16c8",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/bytearray-wrapper.js",
+          "sha256": "4e94ab7b96af8213591ca947154aec8fe1f8e340b325bd5a0988e4573251ccaf",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/bytearray-wrapper.js.map",
+          "sha256": "bb7953fd0422cb60ebbfc8a35f8207af17ef7b5a88c931e50e21483d89c56b22",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/composite-proof/index.d.ts",
+          "sha256": "ca30bb234c4f5b619f819b7eb1a92680ff8d0c8cf4cdc9cf3f3e4f926823b17d",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/composite-proof/index.d.ts.map",
+          "sha256": "f00cf5211fa44e231486ca8e23ef03986f844be710207bbc98fda23d8a3ca586",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/composite-proof/index.js",
+          "sha256": "dc65dc239670f196213f0760c2787d0a54af17a3d86066078d2c5ae89d3af156",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/composite-proof/index.js.map",
+          "sha256": "3308fbbca41dd43c7e673d725017be4358f36921cdf83f533b7cc8c338fbf078",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/composite-proof/proof-spec.d.ts",
+          "sha256": "cfb1953c1bd5bf1fb22496c99f6dd79f8b4263876de043972e56ea6584627d56",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/composite-proof/proof-spec.d.ts.map",
+          "sha256": "a2b2c73fb24541cdc48e1975f76ceae73cb8692ca64a95618c798325508577b6",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/composite-proof/proof-spec.js",
+          "sha256": "eeae6266ab0a3c0f9863d8619aa62657bc4812b4e13ccbf8d3e379c080e22d54",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/composite-proof/proof-spec.js.map",
+          "sha256": "bddf692acad590cd1c41bf8a08f12273b59e12b6b8694e0a142ce8848f5ffeb8",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/composite-proof/proof.d.ts",
+          "sha256": "b5cbd2dbce355d61356f3885781c95532e10de6d0930b00343a5a45ebc216a9a",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/composite-proof/proof.d.ts.map",
+          "sha256": "2865f754c8333283df26c8fe14bd0c5ab0e2e197d5ec7319a857161ccadba59e",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/composite-proof/proof.js",
+          "sha256": "5a83762987c375d53c2a44b851177944008facd69aeb913842e82a5cd32e566e",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/composite-proof/proof.js.map",
+          "sha256": "4026db071ed68272d607be302adbfb237c0269c6ebee8b4bc19879fa77a0c747",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/composite-proof/setup-param.d.ts",
+          "sha256": "96527a2ca5bb0746f28960b19501b68638a5fd80465a536493a9dff686ae4c0a",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/composite-proof/setup-param.d.ts.map",
+          "sha256": "90979d897b2c5d2d08b69a26c8b31921d212bc8c61b99998fc6cfc20614a8d3a",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/composite-proof/setup-param.js",
+          "sha256": "eaf0f9b1961e89f7737dc3767ef0e1fca6998f84ffb668873441becc7c3653ad",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/composite-proof/setup-param.js.map",
+          "sha256": "0d90cc0c3fdb1beb5a2626a6746d34cce3b535752e540e41655d3dac405a50f8",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/composite-proof/statement.d.ts",
+          "sha256": "56c585d53aa4aed5f1a62faf627719285ac8499543da6ca3994c8406e89adcdc",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/composite-proof/statement.d.ts.map",
+          "sha256": "18e10df2a1a89d45c3b453b1cbf642f5a8a9648736186c7cbe55d506390f30be",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/composite-proof/statement.js",
+          "sha256": "c3e91c2aef6438d44aa57bad2a61451ef6308e5afd01084af96b88b4201e0a8e",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/composite-proof/statement.js.map",
+          "sha256": "2a108c7329f682f3dda4d04ef060b611fef4afcc9bd1e71b1f39d0316a9bf749",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/composite-proof/witness.d.ts",
+          "sha256": "f48ec4032495b5650f3f06f089df709edb6169fa5bc5bd30d9b9f8c7cf094231",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/composite-proof/witness.d.ts.map",
+          "sha256": "4d82f1e473a5e4552d1c6b23bfcc12a94211593954c255d8f6592f2fc7b59391",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/composite-proof/witness.js",
+          "sha256": "2fc545cfb17784b95d5c883d0d72ad8337eec478f1a7909012fe503107fc5add",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/composite-proof/witness.js.map",
+          "sha256": "a125caea1954a4335e6273bd6b0bfa772da2049f8ca607b586a0583d190ee27b",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/encoder.d.ts",
+          "sha256": "87643db11656d7f7108a11383cb02cf02daed6baa315b905ccdc3cdbfe5fec18",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/encoder.d.ts.map",
+          "sha256": "ffbfc48db1f8fcb5eba2d4ea02bafc9a1c22f5d9e9a37c0192ce4f18a4dfe983",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/encoder.js",
+          "sha256": "706fc8b9c5283ae1d617aa067ef8336842dd0c965224a725447430862b998b2f",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/encoder.js.map",
+          "sha256": "b0575722ebd745624dbb4eceb1558afd02f8865b8f701aa3f8711e811ecda703",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/frost-dkg.d.ts",
+          "sha256": "3afaa505eb00f1a6d4ffa6eade5b80cbba0fc2edef996d36c84b42179b7863cc",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/frost-dkg.d.ts.map",
+          "sha256": "77dfadcbbb3e0d9b2255e837dbdd9d7a624b93708bd948bd7694232b0161ef63",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/frost-dkg.js",
+          "sha256": "77957e73732840b9bda981ac596f734d0edf6d3b325d53fb80e090d7d8718ebf",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/frost-dkg.js.map",
+          "sha256": "e6db6918ef4dbf569d21f05c6e7652ef6351084dae86d280160e844ab17edbef",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/index.d.ts",
+          "sha256": "e12cff200583f3278ba1a17007b93f0aacdfe4c428cd20387e2a4854427d0031",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/index.d.ts.map",
+          "sha256": "2aa2c5a5d812e9004af1d427a8cfd226026f387a69683329a748207b9150f49b",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/index.js",
+          "sha256": "11ece173880b7ecbce437ed8f75a55cb0babeaa4832c527bb4393cc8224ac09f",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/index.js.map",
+          "sha256": "7abaf5907f1824a70de5761fb0f85f7e34c79d3ae87f46a3a37730130affcce2",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/init.d.ts",
+          "sha256": "7c7ac7292001264667cc38987f105abe0dfc75da952dc6c0ceb8130dc3e17ac1",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/init.d.ts.map",
+          "sha256": "071cf1b0a7a197aaffa7547ed45108cd6d5b72a86e377d0d304a0feed2983146",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/init.js",
+          "sha256": "979f1990e91ec4e2e4b0c557c51092ab86d55fb19a8f3b864c5cba07abcacea8",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/init.js.map",
+          "sha256": "208bb731576aad0219b6ec0405685cca05a656ac2c4047428b001d2a91d53f0d",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/keyed-proofs.d.ts",
+          "sha256": "4016885447ab233f2625c62f164f076a72dd70edaaebdcd94567a208dd6d1f03",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/keyed-proofs.d.ts.map",
+          "sha256": "b7557da62edc8ed25e2336442f48e0499bc9bfb4c22dbfdfe3efac078fac47a0",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/keyed-proofs.js",
+          "sha256": "11fa0f42dfbe0136bbdb072296f4938d2ec64f0872e532e7aeb5cb7c663fb3ab",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/keyed-proofs.js.map",
+          "sha256": "c4be8d748f3a2fe731f5e843b0915661740c9055c747acbde5999e9ea8b70c07",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/legosnark/index.d.ts",
+          "sha256": "b5b5e25f4d27560dd709eeef1306b71f8c54c3063a9039f0d2c716c986827035",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/legosnark/index.d.ts.map",
+          "sha256": "bef31e2a2e39fc532698272a4dd686b944fc4bb12f0f6dfd4f3d8e590cf2466b",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/legosnark/index.js",
+          "sha256": "6c75a2a070452bef9a099eaf147dee7f784e52718413e2fd32366c3944847fc7",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/legosnark/index.js.map",
+          "sha256": "fff17bace4d8bc4d5e9ddb8f6755bfbd35ed802b40ad781dabecf6e782d6087d",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/ped-com.d.ts",
+          "sha256": "a43791109da33500a486ec68a271d0fb948175e7074e9325ea614e7c2a43bf5f",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/ped-com.d.ts.map",
+          "sha256": "a9f21dd73da460ffdade0a915f23fd04fe5cd0f5d9d7b7a0a986566b6ebd53c6",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/ped-com.js",
+          "sha256": "65cf776c020fb4e6705d16385441cd240a2c011fc0c5e9217e65ea2941a73f66",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/ped-com.js.map",
+          "sha256": "39bdb1306fac4959ea066d05857d6314ae6eded83c33ca0ae5f20fc8aab1881f",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/ps/index.d.ts",
+          "sha256": "b479786ed4850253edbbc364dcc65983b2a39fe4bfe51c51bd784254eac1e3f9",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/ps/index.d.ts.map",
+          "sha256": "67960cb0095913e69b69f6ac2c0b7a39aa5d24a2ef4209c11b5432cd5d3300b1",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/ps/index.js",
+          "sha256": "f9fff8eab4237265751fcb4aedb7815a83265237a33289626bbe7abbfa7c3d08",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/ps/index.js.map",
+          "sha256": "40c26200aa55d227e7e22c84c9cf1ca73059b0fd1c91f652c3e49e4be97e19f5",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/ps/keys.d.ts",
+          "sha256": "dfbdbda0aa30814cf18bb04ebcad944ed26999d91613d8ba5d97c82487a14c7e",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/ps/keys.d.ts.map",
+          "sha256": "af26816273a53633c4fbd60cabb3f87134a2b0a22db03e64123d93dc3b5e2cc0",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/ps/keys.js",
+          "sha256": "538c5148081e73b6324433d65237e02bc9062b4b8bc4f1979d36b5e948d7ad3c",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/ps/keys.js.map",
+          "sha256": "d6dba76b6ec938909a81f74489eac6b9c2f713676a719ec0a1c84372cc43b238",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/ps/params.d.ts",
+          "sha256": "a7e995c4cac12d7a898b8f95e6277063d46ea3953d95bee5ab25d0fbd78a8edc",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/ps/params.d.ts.map",
+          "sha256": "5db631d63422b0cb8fc874693246df0c1514a567ce063bf3436907188b257dca",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/ps/params.js",
+          "sha256": "f33d50aa2078e986f4d24ddc059674c869380e0446acf7f9e6492f921255eccf",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/ps/params.js.map",
+          "sha256": "05dc2f9e066c2b8f930e56b9d7d49e8eca9ce9689220aca9a30cd5f8d9055357",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/ps/proof.d.ts",
+          "sha256": "e77c1f85798b29a6481685ce604f468170aba82a0439ab795d576b290046e0ba",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/ps/proof.d.ts.map",
+          "sha256": "8fd9e470276246fcbb5afd22d063c4c94837b4b494ac6a8b2b1dcb64f1274bab",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/ps/proof.js",
+          "sha256": "f9ce38795ebd74306da70a955d659154bec09a68a3db9438b579974a05901cfa",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/ps/proof.js.map",
+          "sha256": "0a171c4b57bbc36b2db1b6f82af474a238a001c55e4473bee00acb4ebf1afa61",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/ps/signature.d.ts",
+          "sha256": "1f969e80bbf1491d05a8e58ecdc026d633f333fae779dcb784fd309f213f3e60",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/ps/signature.d.ts.map",
+          "sha256": "adc3ce3558fbd91fd4ac28c3f9861cad41b5ea8b301442a5a7cc3689da7e35cb",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/ps/signature.js",
+          "sha256": "e119c5afd20ff5c752702d9fcffba9903e6107b590d8543cf7033954c429386a",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/ps/signature.js.map",
+          "sha256": "e6cc792de6d2e387b73899cfecdbec81bde8567cab7132f92fb167562899eb07",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/r1cs/circom-circuit.d.ts",
+          "sha256": "971d18b889ee98c467c73d293902354d38ed9bf70ac6f2885b9588eb562ea755",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/r1cs/circom-circuit.d.ts.map",
+          "sha256": "30757e7050e765339ee949a7c5d570abfd1be4079dc44a048904e20f3cab3060",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/r1cs/circom-circuit.js",
+          "sha256": "90c3e79b06f29a0d01749615fca5e09e1b06e4fc5fcf98cb1dd1be3c9cc09711",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/r1cs/circom-circuit.js.map",
+          "sha256": "3849a3d62da786d052ffee3faa7285b9027990f9d1f7b9362b0e067142dfbd5e",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/r1cs/circom-inputs.d.ts",
+          "sha256": "aba176babe73a523df6c2ee2830d34d29f3a5b155674293920c3ceb160aeb3f3",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/r1cs/circom-inputs.d.ts.map",
+          "sha256": "572b0141a8f7c87de2b86f24a5d6b64f6c0c7af6e15c9dc6fd3e5ed2791b3d1d",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/r1cs/circom-inputs.js",
+          "sha256": "cf4bfbe1a51703e048f0a1cd73ae1ef3b9953a1004eac77a814760876d4507c7",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/r1cs/circom-inputs.js.map",
+          "sha256": "33b8c70734ff493cdbdb7d2b903bea80562b2881f9678cb401c19b820355cfc5",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/r1cs/file.d.ts",
+          "sha256": "88081b697503ba8901777a6fa58d3af7636fd9ab57192210e980aa09dfc25abf",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/r1cs/file.d.ts.map",
+          "sha256": "6930811382a715381452d8c3ba52b05add2816e6177003b608288b1ed729a006",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/r1cs/file.js",
+          "sha256": "fe4986e6f7232db997f0ea3b1d9dd9cf6919fc3aeecc7a1026c4be6a65faa09f",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/r1cs/file.js.map",
+          "sha256": "c20adf14714ec1bd982a562d5bb8bec0115333df939a428c55b6dcd216e31e3f",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/r1cs/index.d.ts",
+          "sha256": "ddea5f9c5e876294b09e0911c63fd37f8594b817786ba0589cac5fa751b80d19",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/r1cs/index.d.ts.map",
+          "sha256": "d17edbc16046f252869f32ba5a310788624f2873ae22a8455f2006442c28f7ea",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/r1cs/index.js",
+          "sha256": "18eb66f35a8b653a060f2f3df0335e2f9483fcfeff5cfb55d4573ba8abc77208",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/r1cs/index.js.map",
+          "sha256": "2542f717ca66149a8591cd291a9496a5804df27c1102a22052bdcad9f343c14c",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/r1cs/setup.d.ts",
+          "sha256": "a147f5f8803a3b99793153ad3337b6f4e0f345f7b40a795894b142f789caa2e8",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/r1cs/setup.d.ts.map",
+          "sha256": "e719c78960948403522d2294de2ce9cc5054ced4aa8e759d9ecfb29116d44117",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/r1cs/setup.js",
+          "sha256": "a893a3dfacd11db8abb19b9a2c3c0da49fa9965a0e6a5219fa70c3404e4775c7",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/r1cs/setup.js.map",
+          "sha256": "f6848560876687d3c08127a588e31d5aee6361ce65606c8c010c562bfb5ab9e2",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/saver/chunked-commitment.d.ts",
+          "sha256": "52aa4eb5d935a559891d21d349219151dc5282a0663824c106c34b1a18ea99db",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/saver/chunked-commitment.d.ts.map",
+          "sha256": "14095134bc1dc676ccc9a96c9fa9f9ff0886da8574b9cee49ce954ec49492122",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/saver/chunked-commitment.js",
+          "sha256": "89215ae9ce69eedcc998adaf01716396f6e7b13ab1eeaf74b5f797eea8738eea",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/saver/chunked-commitment.js.map",
+          "sha256": "ef03e4d6c804683072103a865b17975e21b1a62d97ca56030529f7534bd8781d",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/saver/ciphertext.d.ts",
+          "sha256": "9f5822591c047b388bcf84ab93cd7995e8f0ce29189a9228ebe3a6a9eabd890f",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/saver/ciphertext.d.ts.map",
+          "sha256": "a8a6e8606bdca88e1b6710601622c54633a19b7eaeebd7c871e9b45f731a7cb4",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/saver/ciphertext.js",
+          "sha256": "6bb0c861cea265fcfbd17574579f6b83bb1a4b2a2ce7aa754a06578d8afee27d",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/saver/ciphertext.js.map",
+          "sha256": "7f8c9a4b1da02e2394e53a0232ecab6ce3b269ced2c14039d6dfd533e468e0ec",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/saver/decryptor.d.ts",
+          "sha256": "f0aa11c6ffb1e8ccd0fe87f518e865513854acb5e8f712d783243d4a41b9e287",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/saver/decryptor.d.ts.map",
+          "sha256": "be40b9245b3edd64b089cb4530965b41a37f863e1a6ea1d4933de87c2c62ec32",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/saver/decryptor.js",
+          "sha256": "f7e771acb2be895ea991fd34227da5656ca671585c645ae2876dc8c730518c92",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/saver/decryptor.js.map",
+          "sha256": "7b949989a8c4f2ba7f10c2a36289644ee0ce44907b45f85bdf9a3c4d094597d2",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/saver/index.d.ts",
+          "sha256": "320934afcca1d7d2f08b17c25d04ea80df1ff7d0958d9bb1e1cdfafcb5a3fb16",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/saver/index.d.ts.map",
+          "sha256": "61edc5828693822d6f18276072bec46a54215dce046abdd7981d7243c4c848cf",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/saver/index.js",
+          "sha256": "a653af26686b5471fd9a2882c9f6f4ab1feda9a62b513523e93d7db29cc9d5d9",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/saver/index.js.map",
+          "sha256": "da9e06bdc8c44c3bb10bbb1e4ff1d529dad6ce43cd03c127ffa11aa732c4f7bf",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/saver/util.d.ts",
+          "sha256": "cca53b5dd25931e170367fa4c5dad336522820a090d219bcec97e1c52371802b",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/saver/util.d.ts.map",
+          "sha256": "399c59cb01c8383e54aec0bf5eb615aa10dd5f2bd0b61233bc4ce13bfa6cdbf8",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/saver/util.js",
+          "sha256": "c1b21d85c38c971da61d913f725411ab541d75e23d8af28d2d0b0b5af48c9a1a",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/saver/util.js.map",
+          "sha256": "f07df99ff51f1aa2bc770724721a047ab8462a4d96c32de5d65308e8c1cd09db",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/sign-verify-js-objs.d.ts",
+          "sha256": "71f57dbf22fcd35b208b68e669498fdc07067cab78d489a9ce5f73bff9f5f177",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/sign-verify-js-objs.d.ts.map",
+          "sha256": "69bdffc14ad903bd9670e99938bfa9dd254aaad8b9cb611b1c50f323108d93d6",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/sign-verify-js-objs.js",
+          "sha256": "4dbcf0609c215493a4cca155be7b73a56bb74f0054096e53314871d36df6542b",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/sign-verify-js-objs.js.map",
+          "sha256": "878be169cc425f8eb748f82abe115415839726ef193677854ba4b505952208d9",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/threshold-sigs/base-ot.d.ts",
+          "sha256": "b798b0c97a547cc606103ee35b19acf06108f186f7e1834e44e92e7a2d012299",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/threshold-sigs/base-ot.d.ts.map",
+          "sha256": "e64f0d6a5248cc4747ae3061f438ed225cc181fd3aab96bb60f4f3719d6e2a67",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/threshold-sigs/base-ot.js",
+          "sha256": "fb90d7ed32b86cd0be9ac961780ff7feb090d1afcca2e7d29df32d121de8a30b",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/threshold-sigs/base-ot.js.map",
+          "sha256": "f7b0b78e2a227b6d3cce7e837bed33867d573c478dd45786672be9bc54060633",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/threshold-sigs/bbs-plus.d.ts",
+          "sha256": "23b40a08b5761efd8a9992eb4e0ab6bc3ca479feb9542100671315a9ed93ee18",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/threshold-sigs/bbs-plus.d.ts.map",
+          "sha256": "0e2dfb52db91645c9736ec4f4bd74198bab2ddd4aec8ad7694592e2aab7f6e97",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/threshold-sigs/bbs-plus.js",
+          "sha256": "d0de5b8e279adfbf7a617c692766df0784980f86dc29fd0325923f89542009b3",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/threshold-sigs/bbs-plus.js.map",
+          "sha256": "29247ef54f6b15b599063c1b8d936cf2c310c6698d50d7521422a142ad0c0e45",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/threshold-sigs/bbs.d.ts",
+          "sha256": "7e7921e7c5cd86492cb09ef8c6cbfbffe28dad8158415e9e6ef740397297722e",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/threshold-sigs/bbs.d.ts.map",
+          "sha256": "26d21ae89d1a97cd7c6f572d5d6b59ab6e6c9981692b892480a25bf4fef65717",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/threshold-sigs/bbs.js",
+          "sha256": "68e849b7bc778235f760f061dc7ed5b50fb41534c583e910a8111279ceaa03e0",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/threshold-sigs/bbs.js.map",
+          "sha256": "84c35a063723502514d1a5a99c712168098bfc9b03a2ef8cc4396956fd5e0063",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/threshold-sigs/common.d.ts",
+          "sha256": "838b7482f99d974f69a48b5896badefebf614da15f3487c031ac89df36b34d81",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/threshold-sigs/common.d.ts.map",
+          "sha256": "f5b561d3b3d1e09d30ec7f24eaa893a6d970d9337bfa0ae3e1a12e172df158e2",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/threshold-sigs/common.js",
+          "sha256": "00c94fb6526f0531871786ff0f1739d9ba851a0a178eb117a7db7578ab03c00d",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/threshold-sigs/common.js.map",
+          "sha256": "a8d7cf021835e0ddcee98520cdc3bd1c256d4cfe893ae713eb6e24147ea8bce5",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/threshold-sigs/index.d.ts",
+          "sha256": "f1cee5e9d3aa9e6de7119fc866045ff8febe56f3ca74b478926771ad61669189",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/threshold-sigs/index.d.ts.map",
+          "sha256": "88b8ca13401ba96af9d1d900f4321c88d2704f103879c5fbc9950a229a5f0175",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/threshold-sigs/index.js",
+          "sha256": "903397aa36828211e4efee27659128bae4e6c3361267c0e3aa51959bdbc149c5",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/threshold-sigs/index.js.map",
+          "sha256": "8d580ecdf4058aa1e7685ab2601b0b06538a7bfe211c0609521855b8f4454558",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/types.d.ts",
+          "sha256": "e896e374ebc94d1bb36c1da5957695d5d200d5928310c1122987d713fdce02ba",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/types.d.ts.map",
+          "sha256": "dbfc824a9d1dbb68f45e36ad6465f27ad105f69565d365d8c8a7b65913aec781",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/types.js",
+          "sha256": "0a74597e6e967aa6b668296edfd7d7a4cb2e2e1393e658a92f32564bf3bbfba3",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/types.js.map",
+          "sha256": "1581b93e73f834fd8ed6997ebf0fe3af4366700435f643c4b15e9687ab509869",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/util.d.ts",
+          "sha256": "5633ae4a11fdd5311387353fb0c77da2bd6a8f2d7e239fb9420033aacab6f7c5",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/util.d.ts.map",
+          "sha256": "aef1dd030d22cfcdd401d58fea7b8396edf1e21af9e9d7cb222b72f83f4ccce3",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/util.js",
+          "sha256": "26e1e253fb235eee1a5e15197bc506b7f4edc9fde5d4b5fdc0f92b5b166a62f0",
+          "installed_equal": true
+        },
+        {
+          "path": "lib/util.js.map",
+          "sha256": "b95b2b6aec911a433fcfa93c3f79b77d6ed95eff6c42c5d86f2de5198b6d31c4",
+          "installed_equal": true
+        },
+        {
+          "path": "package.json",
+          "sha256": "08b0ff49daef8b61c0b5f9e7d3466b22f4467daa56fbb50cb0d05e1a06e6b378",
+          "installed_equal": true
+        }
+      ],
+      "installed_differences": []
+    }
+  ]
+}

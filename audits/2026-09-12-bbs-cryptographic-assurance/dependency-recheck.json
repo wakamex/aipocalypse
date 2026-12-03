@@ -1,0 +1,27 @@
+{
+  "checked_at": "2026-09-12T04:27:43.460666+00:00",
+  "baseline_manifest": "../2026-09-11-bbs-adversarial-framework/provenance/source-manifest.json",
+  "baseline_manifest_sha256": "754b5dfe80bd9e44c28dcfd11994408d0f642aed17ebdf2ba4798cb7cf280d02",
+  "packages": [
+    {
+      "name": "@docknetwork/crypto-wasm",
+      "version": "0.33.0",
+      "files_checked": 70,
+      "differences": [],
+      "additional_files": [],
+      "lock_version_matches": true,
+      "lock_integrity_matches": true,
+      "lock_tarball_matches": true
+    },
+    {
+      "name": "@docknetwork/crypto-wasm-ts",
+      "version": "0.67.0",
+      "files_checked": 335,
+      "differences": [],
+      "additional_files": [],
+      "lock_version_matches": true,
+      "lock_integrity_matches": true,
+      "lock_tarball_matches": true
+    }
+  ]
+}

@@ -1,0 +1,489 @@
+{
+  "summary": {
+    "positiveFixtures": 42,
+    "failed": 21,
+    "baseSourceChecks": 16,
+    "baseByteIdentical": 16,
+    "signatureGenerations": 12
+  },
+  "provenance": [
+    {
+      "suite": "bls12-381-sha-256",
+      "kind": "signature",
+      "file": "signature001.json",
+      "byteIdentical": true,
+      "jsonIdentical": true,
+      "sourceSha256": "6fd73f64f4f34e252c1b2cda74906572f80fd542249838635bf82f65c2601ae9"
+    },
+    {
+      "suite": "bls12-381-sha-256",
+      "kind": "signature",
+      "file": "signature004.json",
+      "byteIdentical": true,
+      "jsonIdentical": true,
+      "sourceSha256": "75cfd86fb92c091070d3734f5ae181f71b97ea78f966a24805e1088c8f3b2951"
+    },
+    {
+      "suite": "bls12-381-sha-256",
+      "kind": "signature",
+      "file": "signature010.json",
+      "byteIdentical": true,
+      "jsonIdentical": true,
+      "sourceSha256": "293adb2b8a8c14b7be68554f2a957d2bab86117105399dea27c51ed88e306f46"
+    },
+    {
+      "suite": "bls12-381-sha-256",
+      "kind": "proof",
+      "file": "proof001.json",
+      "byteIdentical": true,
+      "jsonIdentical": true,
+      "sourceSha256": "6210c761de88fbd5933a11169a5fc475425c45001667b7c416a68b5fcacf47bc"
+    },
+    {
+      "suite": "bls12-381-sha-256",
+      "kind": "proof",
+      "file": "proof002.json",
+      "byteIdentical": true,
+      "jsonIdentical": true,
+      "sourceSha256": "76ce779cb083e8b542cc1f3cf9b9ad819ee716b6e2642ba7b5a6fca12851648a"
+    },
+    {
+      "suite": "bls12-381-sha-256",
+      "kind": "proof",
+      "file": "proof003.json",
+      "byteIdentical": true,
+      "jsonIdentical": true,
+      "sourceSha256": "f8d5e429accacf9f5a38edc6d1447e27e73b3c5dd7a033877b4b3c25f3e77d07"
+    },
+    {
+      "suite": "bls12-381-sha-256",
+      "kind": "proof",
+      "file": "proof014.json",
+      "byteIdentical": true,
+      "jsonIdentical": true,
+      "sourceSha256": "d0ad2a93500744a67fe1e4fc04a043031cb16c9041dc874f880f8c4ef5b59341"
+    },
+    {
+      "suite": "bls12-381-sha-256",
+      "kind": "proof",
+      "file": "proof015.json",
+      "byteIdentical": true,
+      "jsonIdentical": true,
+      "sourceSha256": "cb7d1489af09f06fe2b7c57beb9fa5d31ba87648c7035939ba64974d9b2c6741"
+    },
+    {
+      "suite": "bls12-381-shake-256",
+      "kind": "signature",
+      "file": "signature001.json",
+      "byteIdentical": true,
+      "jsonIdentical": true,
+      "sourceSha256": "00c5efaef9db142c8e1ce38bf29782657cb26f561ba09f22af2c268783899490"
+    },
+    {
+      "suite": "bls12-381-shake-256",
+      "kind": "signature",
+      "file": "signature004.json",
+      "byteIdentical": true,
+      "jsonIdentical": true,
+      "sourceSha256": "4bfb4999a53f14ad8056d645b9e7f8fa16a403dae453bca199d8bdc7283b1c64"
+    },
+    {
+      "suite": "bls12-381-shake-256",
+      "kind": "signature",
+      "file": "signature010.json",
+      "byteIdentical": true,
+      "jsonIdentical": true,
+      "sourceSha256": "589fb57060fc329b2841b86661dfae9afae47e40bf2bf7370a32e1d78ea84b94"
+    },
+    {
+      "suite": "bls12-381-shake-256",
+      "kind": "proof",
+      "file": "proof001.json",
+      "byteIdentical": true,
+      "jsonIdentical": true,
+      "sourceSha256": "9d5dba92040019989ec504012b707a36f289374bc6f0d79e915196ac2fadfc2e"
+    },
+    {
+      "suite": "bls12-381-shake-256",
+      "kind": "proof",
+      "file": "proof002.json",
+      "byteIdentical": true,
+      "jsonIdentical": true,
+      "sourceSha256": "7b97ad80bc448e51f3e127f67bc133a55a246efe1d881ffb71aef04d0b0f8f1f"
+    },
+    {
+      "suite": "bls12-381-shake-256",
+      "kind": "proof",
+      "file": "proof003.json",
+      "byteIdentical": true,
+      "jsonIdentical": true,
+      "sourceSha256": "3f04fdb7b5e0c98549f51a696fc98c078007e2a4c35d4b7fa9603b0b3ed44730"
+    },
+    {
+      "suite": "bls12-381-shake-256",
+      "kind": "proof",
+      "file": "proof014.json",
+      "byteIdentical": true,
+      "jsonIdentical": true,
+      "sourceSha256": "f798376dd4e0c9ec59ee8f5d7cdd19da1951759c62ba7a26b78ea2c0fe5118a9"
+    },
+    {
+      "suite": "bls12-381-shake-256",
+      "kind": "proof",
+      "file": "proof015.json",
+      "byteIdentical": true,
+      "jsonIdentical": true,
+      "sourceSha256": "de6d6440f72125878fe56fb3bb6305018225a0529ded9586465c1d37847c8f3d"
+    }
+  ],
+  "records": [
+    {
+      "family": "fixture_data",
+      "suite": "bls12-381-sha-256",
+      "kind": "signature",
+      "file": "signature001.json",
+      "fixtureSha256": "6fd73f64f4f34e252c1b2cda74906572f80fd542249838635bf82f65c2601ae9",
+      "generatedMatches": true,
+      "verified": true
+    },
+    {
+      "family": "fixture_data",
+      "suite": "bls12-381-sha-256",
+      "kind": "signature",
+      "file": "signature004.json",
+      "fixtureSha256": "75cfd86fb92c091070d3734f5ae181f71b97ea78f966a24805e1088c8f3b2951",
+      "generatedMatches": true,
+      "verified": true
+    },
+    {
+      "family": "fixture_data",
+      "suite": "bls12-381-sha-256",
+      "kind": "signature",
+      "file": "signature010.json",
+      "fixtureSha256": "293adb2b8a8c14b7be68554f2a957d2bab86117105399dea27c51ed88e306f46",
+      "generatedMatches": true,
+      "verified": true
+    },
+    {
+      "family": "fixture_data",
+      "suite": "bls12-381-sha-256",
+      "kind": "proof",
+      "file": "proof001.json",
+      "fixtureSha256": "6210c761de88fbd5933a11169a5fc475425c45001667b7c416a68b5fcacf47bc",
+      "verified": true
+    },
+    {
+      "family": "fixture_data",
+      "suite": "bls12-381-sha-256",
+      "kind": "proof",
+      "file": "proof002.json",
+      "fixtureSha256": "76ce779cb083e8b542cc1f3cf9b9ad819ee716b6e2642ba7b5a6fca12851648a",
+      "verified": true
+    },
+    {
+      "family": "fixture_data",
+      "suite": "bls12-381-sha-256",
+      "kind": "proof",
+      "file": "proof003.json",
+      "fixtureSha256": "f8d5e429accacf9f5a38edc6d1447e27e73b3c5dd7a033877b4b3c25f3e77d07",
+      "verified": true
+    },
+    {
+      "family": "fixture_data",
+      "suite": "bls12-381-sha-256",
+      "kind": "proof",
+      "file": "proof014.json",
+      "fixtureSha256": "d0ad2a93500744a67fe1e4fc04a043031cb16c9041dc874f880f8c4ef5b59341",
+      "verified": true
+    },
+    {
+      "family": "fixture_data",
+      "suite": "bls12-381-sha-256",
+      "kind": "proof",
+      "file": "proof015.json",
+      "fixtureSha256": "cb7d1489af09f06fe2b7c57beb9fa5d31ba87648c7035939ba64974d9b2c6741",
+      "verified": true
+    },
+    {
+      "family": "fixture_data_blind",
+      "suite": "bls12-381-sha-256",
+      "kind": "signature",
+      "file": "signature001.json",
+      "fixtureSha256": "afa50df1a544cfee3f2d80f4858ed19756fc4331642e87101b1e98fd66d6d0d6",
+      "generatedMatches": true,
+      "verified": true
+    },
+    {
+      "family": "fixture_data_blind",
+      "suite": "bls12-381-sha-256",
+      "kind": "signature",
+      "file": "signature002.json",
+      "fixtureSha256": "33c133b3806602b3e010935456428fa4f166458aebf94ea0e55a9ec7095b8e21",
+      "generatedMatches": true,
+      "verified": true
+    },
+    {
+      "family": "fixture_data_blind",
+      "suite": "bls12-381-sha-256",
+      "kind": "signature",
+      "file": "signature003.json",
+      "fixtureSha256": "69fc025d2ef5b46e556619481760ac2d8a5ef3a00d3cb247ffadf3f06eda410f",
+      "generatedMatches": true,
+      "verified": true
+    },
+    {
+      "family": "fixture_data_blind",
+      "suite": "bls12-381-sha-256",
+      "kind": "signature",
+      "file": "signature004.json",
+      "fixtureSha256": "2946da32457083672ecaea210e9e5c27a0e34c7271785883b1818dc1c2e2a74e",
+      "generatedMatches": true,
+      "verified": true
+    },
+    {
+      "family": "fixture_data_blind",
+      "suite": "bls12-381-sha-256",
+      "kind": "signature",
+      "file": "signature005.json",
+      "fixtureSha256": "18980208846cb9cd064843eddddf54a1a5d4cfdb8bfbe00d63b70b5e138038d3",
+      "generatedMatches": true,
+      "verified": true
+    },
+    {
+      "family": "fixture_data_blind",
+      "suite": "bls12-381-sha-256",
+      "kind": "proof",
+      "file": "proof001.json",
+      "fixtureSha256": "ebc024b52f529eda5e509228242579b8ca61cad161f85c303b91082851805fdf",
+      "verified": true
+    },
+    {
+      "family": "fixture_data_blind",
+      "suite": "bls12-381-sha-256",
+      "kind": "proof",
+      "file": "proof002.json",
+      "fixtureSha256": "eb45467fb4b447ab0e856dafe427f653c62517a85fe022c54228c5d37337373e",
+      "verified": true
+    },
+    {
+      "family": "fixture_data_blind",
+      "suite": "bls12-381-sha-256",
+      "kind": "proof",
+      "file": "proof003.json",
+      "fixtureSha256": "d0caff7fc4153c9c65a21313e518e6a41e2bfecd3190b43c456c1f346650640f",
+      "verified": true
+    },
+    {
+      "family": "fixture_data_blind",
+      "suite": "bls12-381-sha-256",
+      "kind": "proof",
+      "file": "proof004.json",
+      "fixtureSha256": "6b9df51cd9308afc8c64b4b77808da1235833420ee5ab928fd5dbbb3f9832804",
+      "verified": true
+    },
+    {
+      "family": "fixture_data_blind",
+      "suite": "bls12-381-sha-256",
+      "kind": "proof",
+      "file": "proof005.json",
+      "fixtureSha256": "c0b8403a7c33fec2c892b7519bb42c2812a59bdca280847d2015add29e3fd91a",
+      "verified": true
+    },
+    {
+      "family": "fixture_data_blind",
+      "suite": "bls12-381-sha-256",
+      "kind": "proof",
+      "file": "proof006.json",
+      "fixtureSha256": "09c826270f2cdb9a86424d427e57a97d8501562253f2d317dce444bd9eca5e3b",
+      "verified": true
+    },
+    {
+      "family": "fixture_data_blind",
+      "suite": "bls12-381-sha-256",
+      "kind": "proof",
+      "file": "proof007.json",
+      "fixtureSha256": "436dd243f6d855a58f83cc71731ef7a58ba81c2f3ee4f673fa4cf210cc72bb4b",
+      "verified": true
+    },
+    {
+      "family": "fixture_data_blind",
+      "suite": "bls12-381-sha-256",
+      "kind": "proof",
+      "file": "proof008.json",
+      "fixtureSha256": "b5815f0ddcfa307467900fd9c1ce2e47aa5cc6aba9004a3dc7c1dfe1c621fa15",
+      "verified": true
+    },
+    {
+      "family": "fixture_data",
+      "suite": "bls12-381-shake-256",
+      "kind": "signature",
+      "file": "signature001.json",
+      "fixtureSha256": "00c5efaef9db142c8e1ce38bf29782657cb26f561ba09f22af2c268783899490",
+      "generatedMatches": false,
+      "verified": false
+    },
+    {
+      "family": "fixture_data",
+      "suite": "bls12-381-shake-256",
+      "kind": "signature",
+      "file": "signature004.json",
+      "fixtureSha256": "4bfb4999a53f14ad8056d645b9e7f8fa16a403dae453bca199d8bdc7283b1c64",
+      "generatedMatches": false,
+      "verified": false
+    },
+    {
+      "family": "fixture_data",
+      "suite": "bls12-381-shake-256",
+      "kind": "signature",
+      "file": "signature010.json",
+      "fixtureSha256": "589fb57060fc329b2841b86661dfae9afae47e40bf2bf7370a32e1d78ea84b94",
+      "generatedMatches": false,
+      "verified": false
+    },
+    {
+      "family": "fixture_data",
+      "suite": "bls12-381-shake-256",
+      "kind": "proof",
+      "file": "proof001.json",
+      "fixtureSha256": "9d5dba92040019989ec504012b707a36f289374bc6f0d79e915196ac2fadfc2e",
+      "verified": false
+    },
+    {
+      "family": "fixture_data",
+      "suite": "bls12-381-shake-256",
+      "kind": "proof",
+      "file": "proof002.json",
+      "fixtureSha256": "7b97ad80bc448e51f3e127f67bc133a55a246efe1d881ffb71aef04d0b0f8f1f",
+      "verified": false
+    },
+    {
+      "family": "fixture_data",
+      "suite": "bls12-381-shake-256",
+      "kind": "proof",
+      "file": "proof003.json",
+      "fixtureSha256": "3f04fdb7b5e0c98549f51a696fc98c078007e2a4c35d4b7fa9603b0b3ed44730",
+      "verified": false
+    },
+    {
+      "family": "fixture_data",
+      "suite": "bls12-381-shake-256",
+      "kind": "proof",
+      "file": "proof014.json",
+      "fixtureSha256": "f798376dd4e0c9ec59ee8f5d7cdd19da1951759c62ba7a26b78ea2c0fe5118a9",
+      "verified": false
+    },
+    {
+      "family": "fixture_data",
+      "suite": "bls12-381-shake-256",
+      "kind": "proof",
+      "file": "proof015.json",
+      "fixtureSha256": "de6d6440f72125878fe56fb3bb6305018225a0529ded9586465c1d37847c8f3d",
+      "verified": false
+    },
+    {
+      "family": "fixture_data_blind",
+      "suite": "bls12-381-shake-256",
+      "kind": "signature",
+      "file": "signature001.json",
+      "fixtureSha256": "e9eaf3e6926a195e4967a525bbefb92926ed46d34f9a40eabbf3437329fecc89",
+      "error": "Commitment verification failed."
+    },
+    {
+      "family": "fixture_data_blind",
+      "suite": "bls12-381-shake-256",
+      "kind": "signature",
+      "file": "signature002.json",
+      "fixtureSha256": "89b89468cf3845d5f1b3595e1aa67c42231486a002e805b595560ed5d173a211",
+      "error": "Commitment verification failed."
+    },
+    {
+      "family": "fixture_data_blind",
+      "suite": "bls12-381-shake-256",
+      "kind": "signature",
+      "file": "signature003.json",
+      "fixtureSha256": "0301f01e565c7e1ba1af2fc9e3e5e582b144b86f19549107ae42749a860d8a8b",
+      "error": "Commitment verification failed."
+    },
+    {
+      "family": "fixture_data_blind",
+      "suite": "bls12-381-shake-256",
+      "kind": "signature",
+      "file": "signature004.json",
+      "fixtureSha256": "9cced534d5cfce0ff83945a8bb89d13c8489dbcbbeba0eace6442f2e9caeb8fd",
+      "error": "Commitment verification failed."
+    },
+    {
+      "family": "fixture_data_blind",
+      "suite": "bls12-381-shake-256",
+      "kind": "signature",
+      "file": "signature005.json",
+      "fixtureSha256": "6642bc7f25285927c8a5bbf93d8414e81c5fa8157b2a10031d5a1633362ffb1e",
+      "generatedMatches": false,
+      "verified": false
+    },
+    {
+      "family": "fixture_data_blind",
+      "suite": "bls12-381-shake-256",
+      "kind": "proof",
+      "file": "proof001.json",
+      "fixtureSha256": "abb1b9641751abe07766a5ad7b8d114971422e0bc118c63876a9dd3127c228a0",
+      "verified": false
+    },
+    {
+      "family": "fixture_data_blind",
+      "suite": "bls12-381-shake-256",
+      "kind": "proof",
+      "file": "proof002.json",
+      "fixtureSha256": "dea48caae64c365d5e48fe53cfe5c27c531e6fe1be6d13e2b8dbc4affbadfae8",
+      "verified": false
+    },
+    {
+      "family": "fixture_data_blind",
+      "suite": "bls12-381-shake-256",
+      "kind": "proof",
+      "file": "proof003.json",
+      "fixtureSha256": "75e3a8de29d4731fd773eab48c94d12be862edca53493e270379ff8ecb77cf17",
+      "verified": false
+    },
+    {
+      "family": "fixture_data_blind",
+      "suite": "bls12-381-shake-256",
+      "kind": "proof",
+      "file": "proof004.json",
+      "fixtureSha256": "300e5d33327f2fbea2413a0c11f29e0923ae5e01510aaad9023e7d4e3dc74623",
+      "verified": false
+    },
+    {
+      "family": "fixture_data_blind",
+      "suite": "bls12-381-shake-256",
+      "kind": "proof",
+      "file": "proof005.json",
+      "fixtureSha256": "47358fba21fdbe3907201880950ed4344179478fb872ea3868af88dc58cba2f8",
+      "verified": false
+    },
+    {
+      "family": "fixture_data_blind",
+      "suite": "bls12-381-shake-256",
+      "kind": "proof",
+      "file": "proof006.json",
+      "fixtureSha256": "65d5690d1a0098f68fdc270dec83e3f2d5319ebdc38dfd58e7f365a1b1e09459",
+      "verified": false
+    },
+    {
+      "family": "fixture_data_blind",
+      "suite": "bls12-381-shake-256",
+      "kind": "proof",
+      "file": "proof007.json",
+      "fixtureSha256": "5adc8e19a8e2ef91ee6cf79031244ceb3ebdde5c7d4d006bee8156da378554ea",
+      "verified": false
+    },
+    {
+      "family": "fixture_data_blind",
+      "suite": "bls12-381-shake-256",
+      "kind": "proof",
+      "file": "proof008.json",
+      "fixtureSha256": "2a5643abebe7302246d966e82297316fb78471b7a29c14d6461e9cf473e36ab6",
+      "verified": false
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><title>How it works - aipocalypse</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main>
+    <header><span class="eyebrow">aipocalypse - speak up before it's too late</span><p><a href="/">Back to boards</a></p><h1>How it works</h1></header>
+    <h2>Who can read and post?</h2>
+    <p>Anyone can read. Posting requires verifying an X account that is on the eligibility list: people whose public profiles and pages show current work at selected AI organizations, checked by automated classification and hand review. <a href="https://github.com/wakamex/aipocalypse/blob/main/docs/ELIGIBILITY_METHOD.md" rel="noreferrer">How eligibility is decided</a> describes the sources, rules and checks. The list itself is private. Suggestions and corrections are welcome.</p>
+    <h2>What happens when I verify?</h2>
+    <p>You sign in with X and return here with a credential stored in your browser. Verification does not submit your draft. Choose any tags you want to disclose, then press Submit. All credentials expire together at common 90-day calendar boundaries. Your verification status shows the next expiry date.</p>
+    <p>After verification, you can revoke Aipocalypse's access in <a href="https://x.com/settings/applications" target="_blank" rel="noopener noreferrer">X app settings</a>. Your posting credential keeps working; renewal or recovery will ask you to authorize again. Revocation removes ongoing access, not records of the verification.</p>
+    <h2>Does signing in reveal who wrote my posts?</h2>
+    <p>The enrollment service learns which X account you verify. When posting, your browser instead produces a zero-knowledge proof of membership without sending that account or your private credential. Readers see your message, posting ID and any tags you select.</p>
+    <h2 id="trust-model">Who do I need to trust?</h2>
+    <ul>
+      <li>Enrollment operator: you trust the operator to enforce eligibility and assign accurate tags. The operator learns your X account and retains enrollment records. Participation itself is not hidden from the operator. Blind issuance keeps your browser's credential secret hidden from the operator. Posting proofs demonstrate membership without revealing your X account or credential.</li>
+      <li>Browser and device: your secrets stay in your browser. You trust your device and the delivered application code to keep them private.</li>
+      <li>X and network services: X sees authorization. Posting and verification do not log visitor IP addresses or HTTP requests. The optional open-test account suggestion form stores the submitted handle and your IP privately for review and deduplication. Hosting and network providers can still observe connection metadata.</li>
+      <li>Posting host and archives: proofs reveal neither your X account nor your credential. Providers control publication and availability; independent copies support reading and restoration.</li>
+      <li>Readers: you choose which tags to disclose and when to reuse an ID. Your writing and tag choices can still give clues to your identity.</li>
+    </ul>
+    <h2 id="cryptography-trust">Why should I trust your cryptography?</h2>
+    <p>The design uses published <a href="https://github.com/decentralized-identity/bbs-signature" rel="noreferrer">BBS signature protocols</a>, implemented through a <a href="https://github.com/wakamex/zkryptium" rel="noreferrer">pinned, patched version of ZKryptium</a>. The browser checks a fixed issuer key, tag vocabulary and common expiry schedule. It generates posting proofs locally instead of sending your credential to the posting API. Blind issuance and scoped pseudonyms follow published protocol specifications. The implementation is checked against protocol test vectors and application-level regression tests.</p>
+    <p>Reviews identified and fixed <a href="https://github.com/wakamex/aipocalypse/blob/main/audits/2026-09-11-codex-bbs-second-pass/REPORT.md" rel="noreferrer">a way for a malicious enrollment operator to mark users through custom tag text</a>. Tags now use fixed numeric IDs with locally defined labels and validated combinations. Integration reviews also found recovery and archive-consistency defects; their fixes have <a href="https://github.com/wakamex/aipocalypse/blob/main/docs/INTEGRATION_RESULTS.md" rel="noreferrer">recorded regression tests</a>.</p>
+    <p>Automated tests cover proof verification, duplicate enrollment, recovery, browser flows and storage failures. The application has not received an independent professional cryptographic audit. The <a href="https://github.com/wakamex/aipocalypse/blob/main/prototype/bbs/AUDIT_STATUS.md" rel="noreferrer">review status</a> records the remaining assurance work. Treat it accordingly if being identified would put you at risk.</p>
+    <h2>When does my posting ID change?</h2>
+    <p>Before submitting, check "Posting as" beside Submit: it shows the same ID readers will see. "New thread, new ID" marks the default when starting a thread. Saved IDs also show their private nickname. Posts sharing an ID can be combined to infer more about you from their tags and text.</p>
+    <p>By default, your posts in the same thread share a posting ID. The "ID for this thread" option keeps that ID when you reload or return later in this browser. A different thread gets a different ID. If you start a thread, your replies keep the opening post's ID.</p>
+    <p>Click "Roll new ID" to change the ID for your next post and subsequent replies in this thread. Earlier posts keep their original IDs. Rolling from a saved ID switches back to a thread-specific ID without deleting the saved one. An ID is not a count of unique people: one person can use several.</p>
+    <h2>Can I keep an ID across threads?</h2>
+    <p>Yes. Click "+ New saved ID" and select it from the dropdown whenever you want to use it. You can optionally give it a private nickname. All IDs have equal status; saved IDs can be used as long-term identities or for a few posts. Reusing an ID makes those posts publicly linkable across threads and boards. Nicknames are never published.</p>
+    <h2>What do the tags disclose?</h2>
+    <p>After verification, you can select from the tags assigned to your credential, or disclose none. A specific employer replaces its broader organization category in your selection. Your employer tag becomes available only after at least 20 people from your organization have joined in the current 90-day period; until then you can show the broader category. An employer tag is never shown together with domain tags, because a specialty inside one organization can narrow to very few people; domain tags can be combined with the category. Your choices can differ on every post and do not determine your posting ID.</p>
+    <h2>What if I reload, change browsers or lose my data?</h2>
+    <p>Credentials and ID choices are stored locally in this browser. Reloading keeps them. An encrypted browser backup preserves your credential, thread ID choices, saved IDs, nicknames and drafts. Alternatively, save the recovery secret in a password manager: entering it in a new browser and verifying the same X account recovers the original credential, but not local nicknames, drafts or rolled ID choices. Verification alone cannot recover a lost secret. Another signup cannot create a second credential for the same account in the same epoch.</p>
+    <h2>Why can posting take a moment?</h2>
+    <p>Your browser loads a small credential engine and prepares the proof locally. The progress indicator shows the current operation. If acceptance is uncertain, use "Check pending post" to retry the original request with its original ID.</p>
+    <h2>Will the history survive an outage?</h2>
+    <p>Public history is replicated to independent storage providers so reading and restoration can survive the write server disappearing. Replication follows acceptance, so a sudden failure before replication finishes can lose recent accepted posts. Independent copies improve recovery; they do not make the service takedown-proof.</p>
+    <h2 id="tech-stack">Technology stack</h2>
+    <ul>
+      <li>Frontend: plain JavaScript, HTML and CSS, built with Vite and served as static assets.</li>
+      <li>Cryptography: BBS signatures with blind issuance, selective disclosure and scoped pseudonyms, using our patched <a href="https://github.com/wakamex/zkryptium" rel="noreferrer">ZKryptium fork</a>. Rust compiles to WebAssembly for browser-side proof generation. The API and public readers verify the proofs.</li>
+      <li>API: Node.js and SQLite handle enrollment, accepted posts and publication. X OAuth verifies account ownership during enrollment or recovery; posting requests omit login credentials.</li>
+      <li>Hosting: Cloudflare Workers Static Assets serves the frontend. The write API runs on a Linux VPS at <a href="https://1984.hosting/" rel="noreferrer">1984 Hosting</a>. The frontend, API and storage can be hosted separately.</li>
+      <li>Storage: public proof archives are replicated to Cloudflare R2 and Backblaze B2. Encrypted issuance records use separate private buckets on both providers. Browser recovery vaults have their own browser-held encryption secrets.</li>
+    </ul>
+    <footer><a href="https://github.com/wakamex/aipocalypse" rel="noreferrer">Source: Aipocalypse</a> · <a href="https://github.com/wakamex/zkryptium" rel="noreferrer">Cryptography: ZKryptium</a> · <a href="/how-it-works.html" aria-current="page">How it works</a></footer>
+  </main>
+</body>
+</html>

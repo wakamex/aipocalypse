@@ -1,0 +1,302 @@
+{
+ "version": 2,
+ "schema": "9505db252f336a145116e7fb075cc93576f003364d0ea2a86f93e324c66e577b",
+ "note": "Employer names and keys are kept private; an employer label is published when that employer becomes disclosable.",
+ "tags": [
+  {
+   "id": 1,
+   "label": "Frontier labs",
+   "kind": "category"
+  },
+  {
+   "id": 2,
+   "kind": "employer",
+   "parent": 1,
+   "domains": [
+    4,
+    8
+   ]
+  },
+  {
+   "id": 4,
+   "label": "AI safety",
+   "kind": "domain"
+  },
+  {
+   "id": 8,
+   "label": "Capabilities research",
+   "kind": "domain"
+  },
+  {
+   "id": 16,
+   "label": "AI governance",
+   "kind": "domain"
+  },
+  {
+   "id": 32,
+   "kind": "employer",
+   "parent": 1,
+   "domains": [
+    4,
+    8
+   ]
+  },
+  {
+   "id": 64,
+   "label": "Other model labs",
+   "kind": "category"
+  },
+  {
+   "id": 128,
+   "label": "AI infrastructure",
+   "kind": "category"
+  },
+  {
+   "id": 256,
+   "label": "AI research & safety",
+   "kind": "category"
+  },
+  {
+   "id": 512,
+   "kind": "employer",
+   "parent": 1,
+   "domains": [
+    8
+   ]
+  },
+  {
+   "id": 2048,
+   "kind": "employer",
+   "parent": 1,
+   "domains": [
+    8
+   ]
+  },
+  {
+   "id": 4096,
+   "kind": "employer",
+   "parent": 1,
+   "domains": [
+    8
+   ]
+  },
+  {
+   "id": 8192,
+   "kind": "employer",
+   "parent": 1,
+   "domains": [
+    8
+   ]
+  },
+  {
+   "id": 16384,
+   "kind": "employer",
+   "parent": 1,
+   "domains": [
+    8
+   ]
+  },
+  {
+   "id": 32768,
+   "kind": "employer",
+   "parent": 1,
+   "domains": [
+    8
+   ]
+  },
+  {
+   "id": 65536,
+   "kind": "employer",
+   "parent": 1,
+   "domains": [
+    8
+   ]
+  },
+  {
+   "id": 131072,
+   "kind": "employer",
+   "parent": 1,
+   "domains": [
+    8
+   ]
+  },
+  {
+   "id": 262144,
+   "kind": "employer",
+   "parent": 1,
+   "domains": [
+    4,
+    8
+   ]
+  },
+  {
+   "id": 524288,
+   "kind": "employer",
+   "parent": 1,
+   "domains": [
+    8
+   ]
+  },
+  {
+   "id": 1048576,
+   "kind": "employer",
+   "parent": 1,
+   "domains": [
+    8
+   ]
+  },
+  {
+   "id": 2097152,
+   "kind": "employer",
+   "parent": 1,
+   "domains": [
+    8
+   ]
+  },
+  {
+   "id": 4194304,
+   "kind": "employer",
+   "parent": 1,
+   "domains": [
+    8
+   ]
+  },
+  {
+   "id": 8388608,
+   "kind": "employer",
+   "parent": 256,
+   "domains": [
+    4
+   ]
+  },
+  {
+   "id": 16777216,
+   "kind": "employer",
+   "parent": 128,
+   "domains": [
+    8
+   ]
+  },
+  {
+   "id": 33554432,
+   "kind": "employer",
+   "parent": 64,
+   "domains": [
+    8
+   ]
+  },
+  {
+   "id": 67108864,
+   "kind": "employer",
+   "parent": 256,
+   "domains": [
+    8
+   ]
+  },
+  {
+   "id": 134217728,
+   "kind": "employer",
+   "parent": 64,
+   "domains": [
+    8
+   ]
+  },
+  {
+   "id": 268435456,
+   "kind": "employer",
+   "parent": 128,
+   "domains": [
+    8
+   ]
+  },
+  {
+   "id": 536870912,
+   "kind": "employer",
+   "parent": 128,
+   "domains": [
+    8
+   ]
+  },
+  {
+   "id": 1073741824,
+   "kind": "employer",
+   "parent": 256,
+   "domains": [
+    4
+   ]
+  },
+  {
+   "id": 2147483648,
+   "kind": "employer",
+   "parent": 1,
+   "domains": [
+    4,
+    8
+   ]
+  },
+  {
+   "id": 4294967296,
+   "kind": "employer",
+   "parent": 64,
+   "domains": [
+    8
+   ]
+  },
+  {
+   "id": 8589934592,
+   "kind": "employer",
+   "parent": 64,
+   "domains": [
+    8
+   ]
+  },
+  {
+   "id": 17179869184,
+   "kind": "employer",
+   "parent": 64,
+   "domains": [
+    8
+   ]
+  },
+  {
+   "id": 34359738368,
+   "kind": "employer",
+   "parent": 64,
+   "domains": [
+    8
+   ]
+  },
+  {
+   "id": 68719476736,
+   "kind": "employer",
+   "parent": 64,
+   "domains": [
+    8
+   ]
+  },
+  {
+   "id": 137438953472,
+   "kind": "employer",
+   "parent": 64,
+   "domains": [
+    8
+   ]
+  },
+  {
+   "id": 274877906944,
+   "kind": "employer",
+   "parent": 64,
+   "domains": [
+    8
+   ]
+  },
+  {
+   "id": 549755813888,
+   "kind": "employer",
+   "parent": 64,
+   "domains": [
+    8
+   ]
+  }
+ ]
+}

@@ -1,0 +1,564 @@
+{
+  "sources": [
+    {
+      "family": "fixture_data_blind",
+      "sha256": "b38acd6e6ea342ba858e5d1a51d4f4e468c52d133f524346d99cc5f03cf85318",
+      "quotedHexValues": 197
+    },
+    {
+      "family": "fixture_data_nym",
+      "sha256": "e2d43f6f55df75ed679da2cd83c447bcb146b9fb3f82e4660b3166bc5fed172d",
+      "quotedHexValues": 153
+    }
+  ],
+  "summary": {
+    "checked": 68,
+    "matched": 52
+  },
+  "records": [
+    {
+      "family": "fixture_data_blind",
+      "suite": "bls12-381-sha-256",
+      "kind": "signature",
+      "file": "signature001.json",
+      "field": "signature",
+      "matched": true
+    },
+    {
+      "family": "fixture_data_blind",
+      "suite": "bls12-381-sha-256",
+      "kind": "signature",
+      "file": "signature002.json",
+      "field": "signature",
+      "matched": true
+    },
+    {
+      "family": "fixture_data_blind",
+      "suite": "bls12-381-sha-256",
+      "kind": "signature",
+      "file": "signature003.json",
+      "field": "signature",
+      "matched": true
+    },
+    {
+      "family": "fixture_data_blind",
+      "suite": "bls12-381-sha-256",
+      "kind": "signature",
+      "file": "signature004.json",
+      "field": "signature",
+      "matched": true
+    },
+    {
+      "family": "fixture_data_blind",
+      "suite": "bls12-381-sha-256",
+      "kind": "signature",
+      "file": "signature005.json",
+      "field": "signature",
+      "matched": true
+    },
+    {
+      "family": "fixture_data_blind",
+      "suite": "bls12-381-sha-256",
+      "kind": "proof",
+      "file": "proof001.json",
+      "field": "proof",
+      "matched": true
+    },
+    {
+      "family": "fixture_data_blind",
+      "suite": "bls12-381-sha-256",
+      "kind": "proof",
+      "file": "proof002.json",
+      "field": "proof",
+      "matched": true
+    },
+    {
+      "family": "fixture_data_blind",
+      "suite": "bls12-381-sha-256",
+      "kind": "proof",
+      "file": "proof003.json",
+      "field": "proof",
+      "matched": true
+    },
+    {
+      "family": "fixture_data_blind",
+      "suite": "bls12-381-sha-256",
+      "kind": "proof",
+      "file": "proof004.json",
+      "field": "proof",
+      "matched": true
+    },
+    {
+      "family": "fixture_data_blind",
+      "suite": "bls12-381-sha-256",
+      "kind": "proof",
+      "file": "proof005.json",
+      "field": "proof",
+      "matched": true
+    },
+    {
+      "family": "fixture_data_blind",
+      "suite": "bls12-381-sha-256",
+      "kind": "proof",
+      "file": "proof006.json",
+      "field": "proof",
+      "matched": true
+    },
+    {
+      "family": "fixture_data_blind",
+      "suite": "bls12-381-sha-256",
+      "kind": "proof",
+      "file": "proof007.json",
+      "field": "proof",
+      "matched": true
+    },
+    {
+      "family": "fixture_data_blind",
+      "suite": "bls12-381-sha-256",
+      "kind": "proof",
+      "file": "proof008.json",
+      "field": "proof",
+      "matched": true
+    },
+    {
+      "family": "fixture_data_blind",
+      "suite": "bls12-381-shake-256",
+      "kind": "signature",
+      "file": "signature001.json",
+      "field": "signature",
+      "matched": true
+    },
+    {
+      "family": "fixture_data_blind",
+      "suite": "bls12-381-shake-256",
+      "kind": "signature",
+      "file": "signature002.json",
+      "field": "signature",
+      "matched": true
+    },
+    {
+      "family": "fixture_data_blind",
+      "suite": "bls12-381-shake-256",
+      "kind": "signature",
+      "file": "signature003.json",
+      "field": "signature",
+      "matched": true
+    },
+    {
+      "family": "fixture_data_blind",
+      "suite": "bls12-381-shake-256",
+      "kind": "signature",
+      "file": "signature004.json",
+      "field": "signature",
+      "matched": true
+    },
+    {
+      "family": "fixture_data_blind",
+      "suite": "bls12-381-shake-256",
+      "kind": "signature",
+      "file": "signature005.json",
+      "field": "signature",
+      "matched": true
+    },
+    {
+      "family": "fixture_data_blind",
+      "suite": "bls12-381-shake-256",
+      "kind": "proof",
+      "file": "proof001.json",
+      "field": "proof",
+      "matched": true
+    },
+    {
+      "family": "fixture_data_blind",
+      "suite": "bls12-381-shake-256",
+      "kind": "proof",
+      "file": "proof002.json",
+      "field": "proof",
+      "matched": true
+    },
+    {
+      "family": "fixture_data_blind",
+      "suite": "bls12-381-shake-256",
+      "kind": "proof",
+      "file": "proof003.json",
+      "field": "proof",
+      "matched": true
+    },
+    {
+      "family": "fixture_data_blind",
+      "suite": "bls12-381-shake-256",
+      "kind": "proof",
+      "file": "proof004.json",
+      "field": "proof",
+      "matched": true
+    },
+    {
+      "family": "fixture_data_blind",
+      "suite": "bls12-381-shake-256",
+      "kind": "proof",
+      "file": "proof005.json",
+      "field": "proof",
+      "matched": true
+    },
+    {
+      "family": "fixture_data_blind",
+      "suite": "bls12-381-shake-256",
+      "kind": "proof",
+      "file": "proof006.json",
+      "field": "proof",
+      "matched": true
+    },
+    {
+      "family": "fixture_data_blind",
+      "suite": "bls12-381-shake-256",
+      "kind": "proof",
+      "file": "proof007.json",
+      "field": "proof",
+      "matched": true
+    },
+    {
+      "family": "fixture_data_blind",
+      "suite": "bls12-381-shake-256",
+      "kind": "proof",
+      "file": "proof008.json",
+      "field": "proof",
+      "matched": true
+    },
+    {
+      "family": "fixture_data_nym",
+      "suite": "bls12-381-sha-256",
+      "kind": "nymCommit",
+      "file": "nymCommit001.json",
+      "field": "commitmentWithProof",
+      "matched": true
+    },
+    {
+      "family": "fixture_data_nym",
+      "suite": "bls12-381-sha-256",
+      "kind": "nymCommit",
+      "file": "nymCommit002.json",
+      "field": "commitmentWithProof",
+      "matched": true
+    },
+    {
+      "family": "fixture_data_nym",
+      "suite": "bls12-381-sha-256",
+      "kind": "nymCommit",
+      "file": "nymCommit003.json",
+      "field": "commitmentWithProof",
+      "matched": false
+    },
+    {
+      "family": "fixture_data_nym",
+      "suite": "bls12-381-sha-256",
+      "kind": "nymCommit",
+      "file": "nymCommit004.json",
+      "field": "commitmentWithProof",
+      "matched": false
+    },
+    {
+      "family": "fixture_data_nym",
+      "suite": "bls12-381-sha-256",
+      "kind": "nymSignature",
+      "file": "nymSignature001.json",
+      "field": "signature",
+      "matched": true
+    },
+    {
+      "family": "fixture_data_nym",
+      "suite": "bls12-381-sha-256",
+      "kind": "nymSignature",
+      "file": "nymSignature002.json",
+      "field": "signature",
+      "matched": true
+    },
+    {
+      "family": "fixture_data_nym",
+      "suite": "bls12-381-sha-256",
+      "kind": "nymSignature",
+      "file": "nymSignature003.json",
+      "field": "signature",
+      "matched": true
+    },
+    {
+      "family": "fixture_data_nym",
+      "suite": "bls12-381-sha-256",
+      "kind": "nymSignature",
+      "file": "nymSignature004.json",
+      "field": "signature",
+      "matched": true
+    },
+    {
+      "family": "fixture_data_nym",
+      "suite": "bls12-381-sha-256",
+      "kind": "nymSignature",
+      "file": "nymSignature005.json",
+      "field": "signature",
+      "matched": false
+    },
+    {
+      "family": "fixture_data_nym",
+      "suite": "bls12-381-sha-256",
+      "kind": "nymSignature",
+      "file": "nymSignature006.json",
+      "field": "signature",
+      "matched": false
+    },
+    {
+      "family": "fixture_data_nym",
+      "suite": "bls12-381-sha-256",
+      "kind": "nymProof",
+      "file": "nymProof001.json",
+      "field": "proof",
+      "matched": true
+    },
+    {
+      "family": "fixture_data_nym",
+      "suite": "bls12-381-sha-256",
+      "kind": "nymProof",
+      "file": "nymProof002.json",
+      "field": "proof",
+      "matched": true
+    },
+    {
+      "family": "fixture_data_nym",
+      "suite": "bls12-381-sha-256",
+      "kind": "nymProof",
+      "file": "nymProof003.json",
+      "field": "proof",
+      "matched": true
+    },
+    {
+      "family": "fixture_data_nym",
+      "suite": "bls12-381-sha-256",
+      "kind": "nymProof",
+      "file": "nymProof004.json",
+      "field": "proof",
+      "matched": true
+    },
+    {
+      "family": "fixture_data_nym",
+      "suite": "bls12-381-sha-256",
+      "kind": "nymProof",
+      "file": "nymProof005.json",
+      "field": "proof",
+      "matched": true
+    },
+    {
+      "family": "fixture_data_nym",
+      "suite": "bls12-381-sha-256",
+      "kind": "nymProof",
+      "file": "nymProof006.json",
+      "field": "proof",
+      "matched": true
+    },
+    {
+      "family": "fixture_data_nym",
+      "suite": "bls12-381-sha-256",
+      "kind": "nymProof",
+      "file": "nymProof007.json",
+      "field": "proof",
+      "matched": true
+    },
+    {
+      "family": "fixture_data_nym",
+      "suite": "bls12-381-sha-256",
+      "kind": "nymProof",
+      "file": "nymProof101.json",
+      "field": "proof",
+      "matched": false
+    },
+    {
+      "family": "fixture_data_nym",
+      "suite": "bls12-381-sha-256",
+      "kind": "nymProof",
+      "file": "nymProof102.json",
+      "field": "proof",
+      "matched": false
+    },
+    {
+      "family": "fixture_data_nym",
+      "suite": "bls12-381-sha-256",
+      "kind": "nymProof",
+      "file": "nymProof103.json",
+      "field": "proof",
+      "matched": false
+    },
+    {
+      "family": "fixture_data_nym",
+      "suite": "bls12-381-sha-256",
+      "kind": "nymProof",
+      "file": "nymProof104.json",
+      "field": "proof",
+      "matched": false
+    },
+    {
+      "family": "fixture_data_nym",
+      "suite": "bls12-381-shake-256",
+      "kind": "nymCommit",
+      "file": "nymCommit001.json",
+      "field": "commitmentWithProof",
+      "matched": true
+    },
+    {
+      "family": "fixture_data_nym",
+      "suite": "bls12-381-shake-256",
+      "kind": "nymCommit",
+      "file": "nymCommit002.json",
+      "field": "commitmentWithProof",
+      "matched": true
+    },
+    {
+      "family": "fixture_data_nym",
+      "suite": "bls12-381-shake-256",
+      "kind": "nymCommit",
+      "file": "nymCommit003.json",
+      "field": "commitmentWithProof",
+      "matched": false
+    },
+    {
+      "family": "fixture_data_nym",
+      "suite": "bls12-381-shake-256",
+      "kind": "nymCommit",
+      "file": "nymCommit004.json",
+      "field": "commitmentWithProof",
+      "matched": false
+    },
+    {
+      "family": "fixture_data_nym",
+      "suite": "bls12-381-shake-256",
+      "kind": "nymSignature",
+      "file": "nymSignature001.json",
+      "field": "signature",
+      "matched": true
+    },
+    {
+      "family": "fixture_data_nym",
+      "suite": "bls12-381-shake-256",
+      "kind": "nymSignature",
+      "file": "nymSignature002.json",
+      "field": "signature",
+      "matched": true
+    },
+    {
+      "family": "fixture_data_nym",
+      "suite": "bls12-381-shake-256",
+      "kind": "nymSignature",
+      "file": "nymSignature003.json",
+      "field": "signature",
+      "matched": true
+    },
+    {
+      "family": "fixture_data_nym",
+      "suite": "bls12-381-shake-256",
+      "kind": "nymSignature",
+      "file": "nymSignature004.json",
+      "field": "signature",
+      "matched": true
+    },
+    {
+      "family": "fixture_data_nym",
+      "suite": "bls12-381-shake-256",
+      "kind": "nymSignature",
+      "file": "nymSignature005.json",
+      "field": "signature",
+      "matched": false
+    },
+    {
+      "family": "fixture_data_nym",
+      "suite": "bls12-381-shake-256",
+      "kind": "nymSignature",
+      "file": "nymSignature006.json",
+      "field": "signature",
+      "matched": false
+    },
+    {
+      "family": "fixture_data_nym",
+      "suite": "bls12-381-shake-256",
+      "kind": "nymProof",
+      "file": "nymProof001.json",
+      "field": "proof",
+      "matched": true
+    },
+    {
+      "family": "fixture_data_nym",
+      "suite": "bls12-381-shake-256",
+      "kind": "nymProof",
+      "file": "nymProof002.json",
+      "field": "proof",
+      "matched": true
+    },
+    {
+      "family": "fixture_data_nym",
+      "suite": "bls12-381-shake-256",
+      "kind": "nymProof",
+      "file": "nymProof003.json",
+      "field": "proof",
+      "matched": true
+    },
+    {
+      "family": "fixture_data_nym",
+      "suite": "bls12-381-shake-256",
+      "kind": "nymProof",
+      "file": "nymProof004.json",
+      "field": "proof",
+      "matched": true
+    },
+    {
+      "family": "fixture_data_nym",
+      "suite": "bls12-381-shake-256",
+      "kind": "nymProof",
+      "file": "nymProof005.json",
+      "field": "proof",
+      "matched": true
+    },
+    {
+      "family": "fixture_data_nym",
+      "suite": "bls12-381-shake-256",
+      "kind": "nymProof",
+      "file": "nymProof006.json",
+      "field": "proof",
+      "matched": true
+    },
+    {
+      "family": "fixture_data_nym",
+      "suite": "bls12-381-shake-256",
+      "kind": "nymProof",
+      "file": "nymProof007.json",
+      "field": "proof",
+      "matched": true
+    },
+    {
+      "family": "fixture_data_nym",
+      "suite": "bls12-381-shake-256",
+      "kind": "nymProof",
+      "file": "nymProof101.json",
+      "field": "proof",
+      "matched": false
+    },
+    {
+      "family": "fixture_data_nym",
+      "suite": "bls12-381-shake-256",
+      "kind": "nymProof",
+      "file": "nymProof102.json",
+      "field": "proof",
+      "matched": false
+    },
+    {
+      "family": "fixture_data_nym",
+      "suite": "bls12-381-shake-256",
+      "kind": "nymProof",
+      "file": "nymProof103.json",
+      "field": "proof",
+      "matched": false
+    },
+    {
+      "family": "fixture_data_nym",
+      "suite": "bls12-381-shake-256",
+      "kind": "nymProof",
+      "file": "nymProof104.json",
+      "field": "proof",
+      "matched": false
+    }
+  ]
+}

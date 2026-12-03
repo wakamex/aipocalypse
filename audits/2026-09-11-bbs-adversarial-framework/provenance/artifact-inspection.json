@@ -1,0 +1,411 @@
+{
+  "binary_size": 5590743,
+  "binary_sha256": "59fa79a24972bd982aa73182d27e6d934438a5f438d1a983a28338906288b584",
+  "custom_sections": [
+    {
+      "name": "producers",
+      "size": 123
+    },
+    {
+      "name": "target_features",
+      "size": 44
+    }
+  ],
+  "producers": {
+    "language": [
+      {
+        "name": "Rust",
+        "version": ""
+      }
+    ],
+    "processed-by": [
+      {
+        "name": "rustc",
+        "version": "1.79.0 (129f3b996 2024-06-10)"
+      },
+      {
+        "name": "walrus",
+        "version": "0.19.0"
+      },
+      {
+        "name": "wasm-bindgen",
+        "version": "0.2.86 (2d882c97b)"
+      }
+    ]
+  },
+  "embedded_source_basenames": [
+    "ark-bls12-381-0.4.0/src/curves/util.rs",
+    "ark-ec-0.4.2/src/models/bls12/g2.rs",
+    "ark-ec-0.4.2/src/models/bls12/mod.rs",
+    "ark-ec-0.4.2/src/models/short_weierstrass/affine.rs",
+    "ark-ec-0.4.2/src/pairing.rs",
+    "ark-ec-0.4.2/src/scalar_mul/fixed_base.rs",
+    "ark-ec-0.4.2/src/scalar_mul/variable_base/mod.rs",
+    "ark-ec-0.4.2/src/scalar_mul/wnaf.rs",
+    "ark-ff-0.4.2/src/biginteger/mod.rs",
+    "ark-ff-0.4.2/src/bits.rs",
+    "ark-ff-0.4.2/src/fields/cyclotomic.rs",
+    "ark-ff-0.4.2/src/fields/field_hashers/expander/mod.rs",
+    "ark-ff-0.4.2/src/fields/field_hashers/mod.rs",
+    "ark-ff-0.4.2/src/fields/mod.rs",
+    "ark-ff-0.4.2/src/fields/models/cubic_extension.rs",
+    "ark-ff-0.4.2/src/fields/models/fp/mod.rs",
+    "ark-ff-0.4.2/src/fields/models/fp/montgomery_backend.rs",
+    "ark-ff-0.4.2/src/fields/models/quadratic_extension.rs",
+    "ark-ff-0.4.2/src/fields/prime.rs",
+    "ark-ff-0.4.2/src/fields/utils.rs",
+    "ark-groth16-0.4.0/src/generator.rs",
+    "ark-groth16-0.4.0/src/prover.rs",
+    "ark-groth16-0.4.0/src/r1cs_to_qap.rs",
+    "ark-poly-0.4.2/src/domain/mixed_radix.rs",
+    "ark-poly-0.4.2/src/domain/mod.rs",
+    "ark-poly-0.4.2/src/domain/radix2/fft.rs",
+    "ark-poly-0.4.2/src/domain/radix2/mod.rs",
+    "ark-poly-0.4.2/src/polynomial/univariate/dense.rs",
+    "ark-poly-0.4.2/src/polynomial/univariate/mod.rs",
+    "ark-poly-0.4.2/src/polynomial/univariate/sparse.rs",
+    "ark-r1cs-std-0.4.0/src/alloc.rs",
+    "ark-r1cs-std-0.4.0/src/bits/boolean.rs",
+    "ark-r1cs-std-0.4.0/src/eq.rs",
+    "ark-r1cs-std-0.4.0/src/fields/fp/cmp.rs",
+    "ark-r1cs-std-0.4.0/src/fields/fp/mod.rs",
+    "ark-relations-0.4.0/src/r1cs/constraint_system.rs",
+    "ark-relations-0.4.0/src/r1cs/impl_lc.rs",
+    "ark-serialize-0.4.2/src/impls.rs",
+    "ark-std-0.4.0/src/io/mod.rs",
+    "bbs_plus-0.21.0/src/proof.rs",
+    "bbs_plus-0.21.0/src/proof_23_cdl.rs",
+    "bbs_plus-0.21.0/src/proof_23_ietf.rs",
+    "bbs_plus-0.22.0/src/proof.rs",
+    "bbs_plus-0.22.0/src/proof_23_cdl.rs",
+    "bbs_plus-0.22.0/src/proof_23_ietf.rs",
+    "bbs_plus-0.22.0/src/setup.rs",
+    "bbs_plus-0.22.0/src/signature.rs",
+    "bbs_plus-0.22.0/src/signature_23.rs",
+    "bbs_plus-0.22.0/src/threshold/randomness_generation_phase.rs",
+    "bbs_plus-0.22.0/src/threshold/threshold_bbs.rs",
+    "bbs_plus-0.22.0/src/threshold/threshold_bbs_plus.rs",
+    "bbs_plus-0.22.0/src/threshold/utils.rs",
+    "dock_crypto_utils-0.19.0/src/ff.rs",
+    "dock_crypto_utils-0.19.0/src/msm.rs",
+    "dock_crypto_utils-0.19.0/src/owned_pairs.rs",
+    "dock_crypto_utils-0.19.0/src/randomized_pairing_check.rs/Users/lovesh/.cargo/registry/src/index.crates.io-6f17d22bba15001f/dock_crypto_utils-0.20.0/src/randomized_pairing_check.rs",
+    "dock_crypto_utils-0.19.0/src/transcript.rs",
+    "dock_crypto_utils-0.20.0/src/ff.rs",
+    "dock_crypto_utils-0.20.0/src/hashing_utils.rs",
+    "dock_crypto_utils-0.20.0/src/msm.rs",
+    "dock_crypto_utils-0.20.0/src/owned_pairs.rs",
+    "dock_crypto_utils-0.20.0/src/poly.rs",
+    "dock_crypto_utils-0.20.0/src/transcript.rs",
+    "dock_merlin-3.0.0/src/strobe.rs",
+    "proof_system-0.30.0/src/meta_statement.rs",
+    "proof_system-0.30.0/src/proof_spec.rs",
+    "proof_system-0.30.0/src/statement_proof.rs",
+    "proof_system-0.30.0/src/sub_protocols/bound_check_bpp.rs",
+    "proof_system-0.30.0/src/sub_protocols/saver.rs",
+    "proof_system-0.30.0/src/verifier.rs",
+    "proof_system-0.31.0/src/meta_statement.rs",
+    "proof_system-0.31.0/src/proof_spec.rs",
+    "proof_system-0.31.0/src/prover.rs",
+    "proof_system-0.31.0/src/setup_params.rs",
+    "proof_system-0.31.0/src/statement/mod.rs",
+    "proof_system-0.31.0/src/statement_proof.rs",
+    "proof_system-0.31.0/src/sub_protocols/bound_check_bpp.rs",
+    "proof_system-0.31.0/src/sub_protocols/bound_check_legogroth16.rs",
+    "proof_system-0.31.0/src/sub_protocols/bound_check_smc.rs",
+    "proof_system-0.31.0/src/sub_protocols/bound_check_smc_with_kv.rs",
+    "proof_system-0.31.0/src/sub_protocols/inequality.rs",
+    "proof_system-0.31.0/src/sub_protocols/mod.rs",
+    "proof_system-0.31.0/src/sub_protocols/r1cs_legogorth16.rs",
+    "proof_system-0.31.0/src/sub_protocols/saver.rs",
+    "proof_system-0.31.0/src/sub_protocols/schnorr.rs",
+    "proof_system-0.31.0/src/verifier.rs",
+    "proof_system-0.31.0/src/witness.rs",
+    "rand_chacha-0.3.1/src/guts.rs",
+    "schnorr_pok-0.20.0/src/partial.rs"
+  ],
+  "wasm_js_source_files": [
+    {
+      "path": "accumulator_wasm.js",
+      "same": true
+    },
+    {
+      "path": "bbs_plus_wasm.js",
+      "same": true
+    },
+    {
+      "path": "bbs_wasm.js",
+      "same": true
+    },
+    {
+      "path": "bdd16_kvac_wasm.js",
+      "same": true
+    },
+    {
+      "path": "bound_check_wasm.js",
+      "same": true
+    },
+    {
+      "path": "common.js",
+      "same": true
+    },
+    {
+      "path": "composite_proof_system_wasm.js",
+      "same": true
+    },
+    {
+      "path": "frost_dkg_wasm.js",
+      "same": true
+    },
+    {
+      "path": "index.d.ts",
+      "same": true
+    },
+    {
+      "path": "index.js",
+      "same": true
+    },
+    {
+      "path": "index.web.js",
+      "same": true
+    },
+    {
+      "path": "init_wasm.js",
+      "same": true
+    },
+    {
+      "path": "kb_accumulator_wasm.js",
+      "same": true
+    },
+    {
+      "path": "keyed_proof_wasm.js",
+      "same": true
+    },
+    {
+      "path": "legosnark_wasm.js",
+      "same": true
+    },
+    {
+      "path": "ps_wasm.js",
+      "same": true
+    },
+    {
+      "path": "r1cs_wasm.js",
+      "same": true
+    },
+    {
+      "path": "saver_wasm.js",
+      "same": true
+    },
+    {
+      "path": "setup_params_wasm.js",
+      "same": true
+    },
+    {
+      "path": "threshold_sig_wasm.js",
+      "same": true
+    },
+    {
+      "path": "type_declarations/accumulator.d.ts",
+      "same": true
+    },
+    {
+      "path": "type_declarations/bbs.d.ts",
+      "same": true
+    },
+    {
+      "path": "type_declarations/bbs_plus.d.ts",
+      "same": true
+    },
+    {
+      "path": "type_declarations/bdd16_kvac.d.ts",
+      "same": true
+    },
+    {
+      "path": "type_declarations/bound_check.d.ts",
+      "same": true
+    },
+    {
+      "path": "type_declarations/composite_proof_system.d.ts",
+      "same": true
+    },
+    {
+      "path": "type_declarations/frost_dkg.d.ts",
+      "same": true
+    },
+    {
+      "path": "type_declarations/index.d.ts",
+      "same": true
+    },
+    {
+      "path": "type_declarations/kb_accumulator.d.ts",
+      "same": true
+    },
+    {
+      "path": "type_declarations/keyed_proof.d.ts",
+      "same": true
+    },
+    {
+      "path": "type_declarations/legosnark.d.ts",
+      "same": true
+    },
+    {
+      "path": "type_declarations/ps.d.ts",
+      "same": true
+    },
+    {
+      "path": "type_declarations/r1cs.d.ts",
+      "same": true
+    },
+    {
+      "path": "type_declarations/saver.d.ts",
+      "same": true
+    },
+    {
+      "path": "type_declarations/setup_params.d.ts",
+      "same": true
+    },
+    {
+      "path": "type_declarations/threshold_sig.d.ts",
+      "same": true
+    },
+    {
+      "path": "type_declarations/util.d.ts",
+      "same": true
+    },
+    {
+      "path": "types/BbsPlusPoKSigProof.ts",
+      "same": true
+    },
+    {
+      "path": "types/BbsPlusPoKSigProtocol.ts",
+      "same": true
+    },
+    {
+      "path": "types/BbsPlusSig.ts",
+      "same": true
+    },
+    {
+      "path": "types/BbsPlusSigParams.ts",
+      "same": true
+    },
+    {
+      "path": "types/BbsPoKSigProof.ts",
+      "same": true
+    },
+    {
+      "path": "types/BbsPoKSigProtocol.ts",
+      "same": true
+    },
+    {
+      "path": "types/BbsSig.ts",
+      "same": true
+    },
+    {
+      "path": "types/BbsSigParams.ts",
+      "same": true
+    },
+    {
+      "path": "types/Bddt16MacParams.ts",
+      "same": true
+    },
+    {
+      "path": "types/IKBUniversalAccumulator.ts",
+      "same": true
+    },
+    {
+      "path": "types/IKeypair.ts",
+      "same": true
+    },
+    {
+      "path": "types/INonMembershipWitness.ts",
+      "same": true
+    },
+    {
+      "path": "types/IUniversalAccumulator.ts",
+      "same": true
+    },
+    {
+      "path": "types/PSCommitMessage.ts",
+      "same": true
+    },
+    {
+      "path": "types/PSCommitmentOrMessage.ts",
+      "same": true
+    },
+    {
+      "path": "types/PSPoKSigProof.ts",
+      "same": true
+    },
+    {
+      "path": "types/PSPoKSigProtocol.ts",
+      "same": true
+    },
+    {
+      "path": "types/PSSig.ts",
+      "same": true
+    },
+    {
+      "path": "types/PSSigParams.ts",
+      "same": true
+    },
+    {
+      "path": "types/R1CS.ts",
+      "same": true
+    },
+    {
+      "path": "types/VerifyResult.ts",
+      "same": true
+    },
+    {
+      "path": "types/index.ts",
+      "same": true
+    },
+    {
+      "path": "util_wasm.js",
+      "same": true
+    },
+    {
+      "path": "wasm_module.js",
+      "same": true
+    }
+  ],
+  "crate_git_source_correspondence": [
+    {
+      "crate": "bbs_plus",
+      "version": "0.22.0",
+      "git_revision": "1929e47ad4d004c3bb99a14d0ce6223deb03c9e9",
+      "rust_source_files_equal": 15,
+      "differences": []
+    },
+    {
+      "crate": "proof_system",
+      "version": "0.31.0",
+      "git_revision": "1929e47ad4d004c3bb99a14d0ce6223deb03c9e9",
+      "rust_source_files_equal": 51,
+      "differences": []
+    },
+    {
+      "crate": "schnorr_pok",
+      "version": "0.20.0",
+      "git_revision": "1929e47ad4d004c3bb99a14d0ce6223deb03c9e9",
+      "rust_source_files_equal": 6,
+      "differences": []
+    },
+    {
+      "crate": "dock_crypto_utils",
+      "version": "0.20.0",
+      "git_revision": "1929e47ad4d004c3bb99a14d0ce6223deb03c9e9",
+      "rust_source_files_equal": 22,
+      "differences": []
+    },
+    {
+      "crate": "dock_merlin",
+      "version": "3.0.0",
+      "git_revision": "334001c8c603bab6b55ee96e7638079226ea43ac",
+      "rust_source_files_equal": 4,
+      "differences": []
+    }
+  ],
+  "reproducible_wasm_build_performed": false
+}
