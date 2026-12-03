@@ -23,7 +23,7 @@ test('vocabulary v2 keeps every v1 ID, retires one v1 employer, and adds new emp
     assert(validAttributes(values)); assert.equal(values[0], employer.parent); assert.equal(values[1], employer.bit);
     assert.equal(values.slice(2).reduce((mask, id) => mask | id, 0), employer.domains);
   }
-  // Employer names are private until the server publishes a disclosable employer's label.
+  // Employer names are private until the server publishes an employer's label.
   assert.equal(tagLabel(2), 'Employer'); addEmployerLabels([[2, 'Example Lab'], [4, 'Not an employer']]);
   assert.equal(tagLabel(2), 'Example Lab'); assert.equal(tagLabel(4), 'AI safety');
   assert.deepEqual(attrs, [1, 2, 4, 8, 0]);

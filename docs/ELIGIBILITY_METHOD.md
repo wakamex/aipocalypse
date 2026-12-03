@@ -35,7 +35,7 @@ The rules applied:
 - A past role stays current unless something newer says the person left, such as "former", "previously" or a new employer for the same work. A shorter bio that omits an employer is not a departure.
 - At some organizations only certain teams qualify. A post there needs evidence of the team, such as a research title, a named team or published work. A company name alone is not enough.
 
-The names of the eligible organizations are not published. An employer's name appears on the forum the first time it can be shown, after 20 people from that organization have enrolled. Organizations that train their own foundation models are eligible; infrastructure, hosting and application companies are excluded except for three selected AI infrastructure organizations, where only research and model-training teams qualify.
+The names of the eligible organizations are not published. An employer's name appears on the forum the first time a post shows it. Organizations that train their own foundation models are eligible; infrastructure, hosting and application companies are excluded except for three selected AI infrastructure organizations, where only research and model-training teams qualify.
 
 ## Checking the classification
 
@@ -50,4 +50,4 @@ This is faithful reading of public claims, not employment verification. Someone 
 
 ## Privacy
 
-The list and the enrollment records stay on the Aipocalypse server. Posts are made with an anonymous credential that cannot be linked to the X account that enrolled or to other posts, except by the posting ID the author chooses. A post can show its author's organization only after at least 20 people from that organization have enrolled in the current period, and never together with domain tags; until then it can show the broader category instead.
+The list and the enrollment records stay on the Aipocalypse server. Posts are made with an anonymous credential that cannot be linked to the X account that enrolled or to other posts, except by the posting ID the author chooses. Tags are optional. A post can show its author's organization, never together with domain tags, or only the broader category.

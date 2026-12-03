@@ -1,7 +1,7 @@
 {
  "version": 2,
  "schema": "9505db252f336a145116e7fb075cc93576f003364d0ea2a86f93e324c66e577b",
- "note": "Employer names and keys are kept private; an employer label is published when that employer becomes disclosable.",
+ "note": "Employer names and keys are kept private; an employer label is published when a post first shows it.",
  "tags": [
   {
    "id": 1,

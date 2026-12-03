@@ -2,11 +2,11 @@ import './style.css';
 import pinned from 'virtual:bbs-release';
 import { readDiscussion } from '../archive/bbs-reader.mjs';
 import { boundedJSON } from '../prototype/bbs/bounded-json.mjs';
-import { checkReleaseConfiguration, epochAt, EPOCH_MS, sameConfiguration, EMPLOYER_DISCLOSURE_MINIMUM } from '../protocol/credential-policy.mjs';
+import { checkReleaseConfiguration, epochAt, EPOCH_MS, sameConfiguration } from '../protocol/credential-policy.mjs';
 import { encryptBackup, decryptBackup } from './recovery.mjs';
 import { discussionRoute, discussionUrl } from './discussion.mjs';
 import { BOARDS } from '../protocol/boards.mjs';
-import { addEmployerLabels, tagLabel } from '../protocol/tag-vocabulary.mjs';
+import { addEmployerLabels, hasLabel, tagLabel } from '../protocol/tag-vocabulary.mjs';
 import { postingIdClass } from './id-color.mjs';
 import { resetBrowserState, prepareBrowserState } from './reset-browser.mjs';
 
@@ -48,6 +48,8 @@ function fence() { if (!active || opGeneration !== activeGeneration) throw Error
 const returning = new URLSearchParams(/^#(?:ticket|error)=/.test(location.hash) ? location.hash.slice(1) : '');
 await holdActive(returning.has('ticket') || returning.has('error'), true);
 let state = load();
+// The member's own employer name arrives with verification and is kept with the credential.
+addEmployerLabels(state.employerLabel ? [state.employerLabel] : []);
 const save = () => { if (active) localStorage.setItem(KEY, JSON.stringify(state)); };
 const discardAttempt = () => { delete state.ticket; delete state.recoveryCandidate; delete state.attempt; save(); };
 let reopenRestore = false;
@@ -153,16 +155,11 @@ function tags() {
   (state.credential?.attributes || []).forEach((value, i) => {
     if (!value) return;
     const input = document.createElement('input'); input.type = 'checkbox'; input.value = String(value); input.dataset.slot = String(i + 2);
-    // The employer tag stays hidden until enough people from that employer have joined.
-    if (i === 1 && !config?.disclosableEmployers?.has(value)) {
-      const note = document.createElement('span'); note.className = 'fine';
-      note.textContent = `Your employer tag is hidden until ${EMPLOYER_DISCLOSURE_MINIMUM} people from your employer join`;
-      $('disclosures').append(note); return;
-    }
     // Category and employer are alternatives, and employer is never combined with domain tags.
     const clash = (a, b) => (a < 4 && b < 4) || (a === 3 && b >= 4) || (b === 3 && a >= 4);
     input.onchange = () => { if (input.checked) for (const other of $('disclosures').querySelectorAll('input')) if (other !== input && clash(i + 2, Number(other.dataset.slot))) other.checked = false; };
     const label = document.createElement('label'); label.append(input, ' ' + tagLabel(value)); $('disclosures').append(label);
+    if (i === 1) { const note = document.createElement('span'); note.className = 'fine'; note.textContent = 'Your employer will know the author works there.'; $('disclosures').append(note); }
   });
 }
 function ids() {
@@ -186,9 +183,7 @@ async function api(path, data) {
 }
 async function checkConfig() {
   const fresh = await api('/api/config'); checkReleaseConfiguration(fresh, pinned);
-  const disclosable = new Set(Array.isArray(fresh.disclosableEmployers) ? fresh.disclosableEmployers : []);
   addEmployerLabels(fresh.employerLabels);
-  if (config && [...disclosable].join() !== [...(config.disclosableEmployers ?? [])].join()) { config.disclosableEmployers = disclosable; tags(); }
 }
 async function authorize(action) {
   capture();
@@ -247,6 +242,7 @@ async function finishAuth() {
   catch { fence(); discardAttempt(); throw Error('Verification could not be completed in this browser. Verify again.'); }
   fence();
   if (state.authAction === 'recover') { state.unlock = state.recoveryCandidate; state.secretSaved = true; }
+  state.employerLabel = typeof issued.employerLabel === 'string' ? [credential.attributes[1], issued.employerLabel] : undefined; addEmployerLabels(state.employerLabel ? [state.employerLabel] : []);
   state.credential = credential; state.issuedPending = pending; state.response = issued.response; state.pendingEnrollment = pending; state.enrollmentVault = issued.vault;
   state.config = pinned; discardAttempt(); tags(); $('recovery-secret').value = ''; $('restore').open = false;
   if (!member()) return state.authAction === 'recover' ? 'Recovered a credential from an earlier period. It has expired, so renew it with X to post.' : 'That credential period just ended. Renew with X to post.';
@@ -257,6 +253,10 @@ async function refresh() {
   const currentRoute = JSON.stringify(route);
   const data = await readDiscussion(config, route, envelope => cryptoCall('verify', pinned, envelope));
   if (currentRoute !== JSON.stringify(route)) return;
+  // An employer's name is published once a post carries it; fetch names this browser has not seen yet.
+  const shown = [data.view?.thread?.post, ...(data.view?.items || []).map(item => item.post ?? item)].filter(Boolean);
+  const unnamed = shown.some(post => post.envelope?.post?.tags?.some(([slot, id]) => slot === 3 && !hasLabel(id)));
+  if (unnamed) await checkConfig().catch(() => {});
   view = data.view; route.page = data.page; config.minimumGeneration = data.manifest.generation;
   // The stored floor only moves forward, whichever tab read the older mirror.
   if (active && config.minimumGeneration >= storedGeneration()) localStorage.setItem('aip-bbs-seen-generation', String(config.minimumGeneration));
@@ -392,7 +392,7 @@ $('import').onclick = () => operation(async () => {
   catch { fence(); throw Error('That backup is incomplete or damaged.'); }
   fence();
   const { ticket, attempt, recoveryCandidate, authAction, ...kept } = recovered;
-  state = { ...kept, newThread: kept.newThread || random(16), credential, secretSaved: true }; save(); tags(); ids(); mask(); $('restore').open = false;
+  state = { ...kept, newThread: kept.newThread || random(16), credential, secretSaved: true }; addEmployerLabels(state.employerLabel ? [state.employerLabel] : []); save(); tags(); ids(); mask(); $('restore').open = false;
   $('text').value = state.drafts[draftKey()] || ''; status('Credential restored.');
 });
 $('recover-server').onclick = () => operation(() => authorize('recover'));

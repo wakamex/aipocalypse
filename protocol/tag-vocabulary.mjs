@@ -14,8 +14,9 @@ export const ATTRIBUTE_COUNT = 2 + DOMAIN_IDS.length;
 // The serialization TAG_SCHEMA hashes, for checking a private full vocabulary.
 export const vocabularyBytes = full => JSON.stringify({ version: full.version, tags: full.tags.map(freeze) });
 export const publicTag = ({ label, key, ...tag }) => tag.kind === 'employer' ? tag : { ...tag, label };
+export const hasLabel = id => labels.has(id);
 export function tagLabel(id) { return labels.get(id) || (byId.get(id)?.kind === 'employer' ? 'Employer' : 'Unknown tag'); }
-// The server publishes an employer's label once that employer is disclosable.
+// The server publishes an employer's label once a post shows it, and sends members their own.
 export function addEmployerLabels(entries) {
   for (const entry of Array.isArray(entries) ? entries : []) {
     const [id, label] = Array.isArray(entry) ? entry : [];

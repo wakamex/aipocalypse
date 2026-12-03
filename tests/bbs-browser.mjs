@@ -83,10 +83,10 @@ try {
         assert.match(await page.locator('#status').textContent(), /^Verified\./);
       } else await login(page, account);
       assert(await page.locator('#disclosures').isVisible());
-      // With two demo accounts, no employer reaches the disclosure minimum: the tag is hidden and refused.
-      assert.match(await page.locator('#disclosures').textContent(), /hidden until 20 people from your employer join/);
-      const forged = await fetch(api + '/api/posts', {method: 'POST', headers: {'Content-Type': 'application/json', Origin: origin}, body: JSON.stringify({post: {tags: [[3, 2]]}, pseudonym: '', proof: ''})});
-      assert.equal(forged.status, 400); assert.match((await forged.json()).error, /employer tag is hidden/);
+      // The employer tag is offered from the start, with a warning; every tag stays unchecked until chosen.
+      assert.equal(await page.locator('#disclosures input[data-slot="3"]').count(), 1);
+      assert.match(await page.locator('#disclosures').textContent(), /Your employer will know the author works there/);
+      assert.equal(await page.locator('#disclosures input:checked').count(), 0);
       assert(await page.locator('#save-secret').isVisible());
       // Copying does not dismiss the warning; only an explicit confirmation does.
       await page.locator('#callout-copy').click(); await page.waitForTimeout(100); assert(await page.locator('#save-secret').isVisible());

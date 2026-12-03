@@ -39,16 +39,15 @@ test('signed bounded history pages preserve replies, anchor routes and full publ
     const restored = new CredentialStore(join(dir, 'target.sqlite')); assert.deepEqual(restored.publicPosts(), store.publicPosts()); restored.close();
   } finally { server.closeAllConnections(); await new Promise(r => server.close(r)); store.close(); }
 });
-test('employer tags become disclosable only at the enrollment minimum, and only the set is reported', async () => {
+test('employer names are published only for employers already shown on accepted posts', async () => {
   const dir = mkdtempSync(join(tmpdir(), 'bbs-disclose-')), store = new CredentialStore(join(dir, 'store.sqlite'));
-  const config = store.config, epoch = p.epochAt();
-  for (let i = 0; i < 3; i++) {
-    const pending = p.newRequest(config, epoch);
-    store.enroll('synthetic-' + i, pending.request, await p.seal(config, p.recoverySecret(), { pending }), i < 2 ? [1, 2, 4, 8, 0] : [1, 32, 4, 8, 0]);
-  }
-  assert.deepEqual(store.disclosableEmployers(2), [2]);
-  assert.deepEqual(store.disclosableEmployers(1), [2, 32]);
-  assert.deepEqual(store.disclosableEmployers(3), []);
-  assert.deepEqual(store.disclosableEmployers(1, epoch + 1), []);
+  const config = store.config, epoch = p.epochAt(), pending = p.newRequest(config, epoch);
+  const issued = store.enroll('synthetic', pending.request, await p.seal(config, p.recoverySecret(), { pending }), [1, 2, 4, 8, 0]);
+  const credential = p.finish(config, pending, issued.response), thread = randomBytes(16).toString('hex');
+  const post = tags => p.present(config, credential, { epoch, board: 'agi', thread, text: 'Tagged', idMode: 'thread', idContext: '0', nonce: randomBytes(32).toString('hex'), tags });
+  store.accept(post([[2, 1], [4, 4]]));
+  assert.deepEqual(store.disclosedEmployers(), []);
+  store.accept(post([[3, 2]])); store.accept(post([[3, 2]]));
+  assert.deepEqual(store.disclosedEmployers(), [2]);
   store.close();
 });

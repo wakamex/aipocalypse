@@ -126,14 +126,6 @@ export class CredentialStore {
   disclosedEmployers() {
     return this.db.prepare("SELECT DISTINCT json_extract(t.value,'$[1]') id FROM bbs_posts, json_each(json_extract(envelope,'$.post.tags')) t WHERE json_extract(t.value,'$[0]')=3").all().map(row => row.id);
   }
-  disclosableEmployers(minimum, epoch = epochAt()) {
-    const counts = new Map();
-    for (const row of this.db.prepare('SELECT response FROM issuance WHERE epoch=?').iterate(epoch)) {
-      const employer = JSON.parse(row.response).attributes[1];
-      counts.set(employer, (counts.get(employer) ?? 0) + 1);
-    }
-    return [...counts].filter(([, n]) => n >= minimum).map(([id]) => id).sort((a, b) => a - b);
-  }
   post(id) {
     const row = this.db.prepare('SELECT * FROM bbs_posts WHERE id=?').get(id);
     if (!row) return undefined;

@@ -12,7 +12,7 @@ import { initializeSuggestions, saveSuggestion, suggestionIP } from './eligibili
 import { enrollmentAttributes } from './credential-eligibility.mjs';
 import { loadEmployerNames } from './employer-names.mjs';
 import { initialize, epochAt, keys, validateRequest, validateVault, requireThat } from '../protocol/bbs.mjs';
-import { sameConfiguration, EMPLOYER_DISCLOSURE_MINIMUM } from '../protocol/credential-policy.mjs';
+import { sameConfiguration } from '../protocol/credential-policy.mjs';
 
 process.umask(0o077);
 const port = Number(process.env.PORT || 5174), mode = process.env.AUTH_MODE;
@@ -59,12 +59,8 @@ const sync = new PublicSync({ generation: () => store.generation, publish: async
 } });
 sync.schedule();
 const transactions = new Map(), receipts = new Map();
-// Disclosable employers, with the label each one reveals; other employer names stay private.
-function disclosure() {
-  const ids = store.disclosableEmployers(EMPLOYER_DISCLOSURE_MINIMUM);
-  const shown = [...new Set([...ids, ...store.disclosedEmployers()])];
-  return { disclosableEmployers: ids, employerLabels: shown.filter(id => names?.labels.has(id)).map(id => [id, names.labels.get(id)]) };
-}
+// Labels of employers already shown on accepted posts; other employer names stay private.
+const employerLabels = () => store.disclosedEmployers().filter(id => names?.labels.has(id)).map(id => [id, names.labels.get(id)]);
 const json = (res, status, data) => { res.writeHead(status, { 'Content-Type': 'application/json' }); res.end(JSON.stringify(data)); };
 const redirect = (res, location) => { res.writeHead(303, { Location: location }); res.end(); };
 // Full-page auth navigations return to the forum with a fixed message instead of raw JSON.
@@ -99,7 +95,9 @@ async function complete(id, tx) {
   if (tx.input.action === 'enroll') { tx.stage = 'private_backup'; await backup.persist(store, id, result.response.epoch); }
   const ticket = randomBytes(32).toString('base64url');
   // The attempt ID lets the browser refuse a result that belongs to a different attempt.
-  receipts.set(ticket, { result: { ...result, action: tx.input.action, attempt: tx.input.attempt }, frontend: tx.frontend, expires: Date.now() + 120000 });
+  // The member's own employer name lets the composer show their employer tag; it goes only to them.
+  const employerLabel = names?.labels.get(result.response.attributes[1]);
+  receipts.set(ticket, { result: { ...result, action: tx.input.action, attempt: tx.input.attempt, ...(employerLabel ? { employerLabel } : {}) }, frontend: tx.frontend, expires: Date.now() + 120000 });
   return tx.frontend + '/#ticket=' + ticket;
 }
 const server = createServer(async (req, res) => {
@@ -116,7 +114,7 @@ const server = createServer(async (req, res) => {
     // Caching preflights keeps them from doubling requests against the proxy rate limits.
     if (req.method === 'OPTIONS') { requireThat(frontendOrigins.includes(req.headers.origin), 'Unapproved frontend'); res.writeHead(204, { 'Access-Control-Max-Age': '600' }); return res.end(); }
     if (req.method === 'POST') requireThat(frontendOrigins.includes(req.headers.origin) || path === '/auth/demo' && req.headers.origin === origin, 'Approved frontend required');
-    if (path === '/api/config' && req.method === 'GET') return json(res, 200, { config: pinned, epoch: epochAt(), authMode: mode, enrollmentPolicy, ...disclosure() });
+    if (path === '/api/config' && req.method === 'GET') return json(res, 200, { config: pinned, epoch: epochAt(), authMode: mode, enrollmentPolicy, employerLabels: employerLabels() });
     if (path === '/api/storage-status' && req.method === 'GET') return json(res, 200, sync.status());
     if (path === '/api/eligibility-suggestions' && req.method === 'POST') {
       if (enrollmentPolicy !== 'open-test') return json(res, 404, { error: 'Suggestions are closed.' });
@@ -174,10 +172,6 @@ const server = createServer(async (req, res) => {
     if (path === '/api/posts' && req.method === 'POST') {
       requireThat(!req.headers.cookie && !req.headers.authorization, 'Posting must omit login credentials');
       const envelope = await body(req);
-      // Slot 3 is the employer tag; refuse it until enough colleagues have enrolled.
-      const employerTag = Array.isArray(envelope?.post?.tags) ? envelope.post.tags.find(t => Array.isArray(t) && t[0] === 3) : undefined;
-      if (employerTag && !store.disclosableEmployers(EMPLOYER_DISCLOSURE_MINIMUM).includes(employerTag[1]))
-        return json(res, 400, { error: 'Your employer tag is hidden until more people from your employer join. Post with your category instead.', rejectedAtCheck: true });
       const accepted = store.accept(envelope);
       json(res, 201, { id: accepted.id, post: store.post(accepted.id) }); sync.schedule(); return;
     }
